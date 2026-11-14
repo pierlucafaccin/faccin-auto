@@ -181,7 +181,7 @@ section.alt{background:var(--paper)}
 dialog.lb{border:0;padding:0;background:transparent;max-width:min(94vw,1100px);width:100%;overflow:hidden}
 /* niente scroll della pagina sotto le finestre aperte */
 dialog:modal{overscroll-behavior:contain}
-dialog::backdrop{overflow:hidden;overscroll-behavior:contain}
+dialog::backdrop{overflow:hidden;overscroll-behavior:contain;touch-action:none}
 dialog.lb::backdrop{background:rgba(5,10,18,.82);backdrop-filter:blur(4px)}
 dialog.lb[open]{animation:pop .3s ease}
 @keyframes pop{from{opacity:0;transform:scale(.96)}}
@@ -987,20 +987,29 @@ let openLb = () => {};
   /* Safari (iPhone) ignora overscroll-behavior quando la finestra non ha nulla da scorrere,
      quindi il trascinamento sullo sfondo o sulla foto muoveva la pagina sotto.
      Blocchiamo il gesto, tranne dove la finestra deve davvero scorrere (e lì solo finché non arriva in cima o in fondo);
-     due dita restano libere per lo zoom, le miniature scorrono di lato. */
+     due dita restano libere per lo zoom, le miniature scorrono di lato.
+     Il listener va sul documento, non sulla finestra: Safari considera "attiva" solo l'area del dialog e sullo
+     sfondo (::backdrop) scorre la pagina senza aspettare il nostro preventDefault. Lo attiviamo solo a finestra aperta. */
   const lockTouch = (d, scroller) => {
     let y0 = 0;
-    d.addEventListener("touchstart", e => { y0 = e.touches[0].clientY; }, {passive:true});
-    d.addEventListener("touchmove", e => {
+    const start = e => { y0 = e.touches[0].clientY; };
+    const move = e => {
       if (e.touches.length > 1) return;
       const y = e.touches[0].clientY, dy = y - y0; y0 = y;
-      if (e.target !== d && e.target.closest(".cd-thumbs")) return;
-      if (e.target !== d && scroller && scroller.scrollHeight > scroller.clientHeight) {
+      const inside = e.target !== d && d.contains(e.target);
+      if (inside && e.target.closest(".cd-thumbs")) return;
+      if (inside && scroller && scroller.scrollHeight > scroller.clientHeight) {
         const top = scroller.scrollTop <= 0, bottom = scroller.scrollTop + scroller.clientHeight >= scroller.scrollHeight - 1;
         if (!(top && dy > 0) && !(bottom && dy < 0)) return;
       }
-      e.preventDefault();
-    }, {passive:false});
+      if (e.cancelable) e.preventDefault();
+    };
+    const sync = () => {
+      const act = d.open ? "addEventListener" : "removeEventListener";
+      document[act]("touchstart", start, {passive:true});
+      document[act]("touchmove", move, {passive:false});
+    };
+    new MutationObserver(sync).observe(d, {attributes:true, attributeFilter:["open"]});
   };
 
   /* header on scroll */
