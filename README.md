@@ -57,7 +57,9 @@ Elimina eventuali record A o CNAME già presenti per `@` e `www` (pagina di parc
 ## 5. Storia (foto d’epoca)
 1. Carica le foto in `img/storia/` (orizzontali, larghe circa 1200 px; vanno bene JPG scansionati).
 2. In `storia.json`, nella tappa giusta, aggiungi a `"foto"` qualcosa come `{"src": "img/storia/san-quirico-1.jpg", "alt": "Il piazzale di San Quirico negli anni ’70"}`.
-3. Le foto delle tappe passate compaiono in seppia e tornano a colori al passaggio del mouse; una tappa senza foto mostra una cornice d’epoca con anno e luogo.
+3. Una tappa può avere un video al posto delle foto: `"video": {"src": "img/storia/nome.mp4", "poster": "img/storia/nome.webp", "alt": "Descrizione"}`. Il video si carica solo quando qualcuno preme "Guarda il video".
+
+Colori e caratteri del sito sono all’inizio di `index.html`: `--s1`…`--s5` sono le cinque strisce della facciata, `--display` il carattere dei titoli (Jost), `--body` quello dei testi (Libre Franklin).
 
 ## 6. Recensioni automatiche (facoltativo)
 Una GitHub Action (`.github/workflows/recensioni.yml`) aggiorna ogni giorno `reviews.json` con valutazione media, numero di recensioni e le recensioni che Google rende disponibili.

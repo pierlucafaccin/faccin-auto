@@ -159,6 +159,17 @@
       ]
     },
     {
+      "era": "1989",
+      "titolo": "Il salone in un video dell’epoca",
+      "testo": "Girato il 21 gennaio 1989, poco dopo il trasferimento a Cornedo: la facciata a strisce con la vecchia insegna, le auto nel piazzale e, in salone, una Ferrari Testarossa.",
+      "video": {
+        "src": "img/storia/cornedo-1989.mp4",
+        "poster": "img/storia/cornedo-1989.webp",
+        "alt": "La sede di via Monte Ortigara 75, 21 gennaio 1989 (28 secondi, senza audio)"
+      },
+      "foto": []
+    },
+    {
       "era": "Oggi",
       "titolo": "Via Monte Ortigara 72",
       "luogo": "Cornedo Vicentino",
@@ -176,5 +187,6 @@
         }
       ]
     }
-  ]
+  ],
+  "_istruzioni": "Ogni tappa: era, titolo, luogo, indirizzo, testo, foto (lista di {src, alt}) oppure video ({src, poster, alt}). Foto e video vanno in img/storia/."
 }
