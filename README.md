@@ -56,8 +56,8 @@ Elimina eventuali record A o CNAME già presenti per `@` e `www` (pagina di parc
 - Le auto sono separate da una virgola. Con la lista vuota (`"auto": []`) il sito mostra “In arrivo”.
 - Il sito si aggiorna da solo dopo circa un minuto dal commit.
 
-### Cataloghi Suzuki
-Sono in `cataloghi/`. Quando esce un’edizione nuova sostituisci il PDF tenendo **lo stesso nome** (`swift-hybrid.pdf`, `vitara-hybrid.pdf`, `s-cross-hybrid.pdf`, `e-vitara.pdf`, `across-plug-in.pdf`): i link restano validi. Prima controlla che non ci siano prezzi.
+### Materiale Suzuki
+Il sito non usa logo, cataloghi né immagini ufficiali Suzuki, solo i nomi dei modelli e foto nostre. Prima di aggiungerli serve l’ok scritto di Suzuki.
 
 ## 5. Storia (foto d’epoca)
 1. Carica le foto in `img/storia/` (orizzontali, larghe circa 1200 px; vanno bene JPG scansionati).

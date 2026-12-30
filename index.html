@@ -62,8 +62,6 @@ nav.main{margin-left:auto}
 nav.main ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 nav.main a{display:block;padding:10px 0;font-size:16px;font-weight:500;color:var(--ink);text-decoration:none}
 nav.main a:hover{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:7px}
-.suzuki{background:#fff;padding:4px 6px;border-radius:4px;flex:none}
-.suzuki img{height:34px;width:auto}
 .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-weight:600;height:44px;padding:0 16px;cursor:pointer}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 20px;font-weight:600;font-size:16px;line-height:1.2;text-decoration:none;border:1.5px solid transparent;border-radius:8px;cursor:pointer;background:none;color:var(--ink)}
@@ -119,12 +117,13 @@ section.alt{background:var(--paper)}
 .empty p{margin-top:4px;max-width:60ch;text-wrap:balance}
 
 /* gamma */
-.models{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
-.model{background:var(--paper);border-radius:var(--r);padding:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center}
-.model img{width:100%;height:auto}
-.model p{font-size:16px;color:var(--muted);margin:2px 0 8px}
-.model .azioni{display:flex;flex-wrap:wrap;gap:0 18px}
-.model .lnk{font-size:16px}
+.gamma{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.gamma>img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.models{list-style:none;margin:0;padding:0}
+.models li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 20px;padding:12px 0;border-bottom:1px solid var(--line)}
+.models li:first-child{border-top:1px solid var(--line)}
+.models p{grid-column:1;font-size:16px;color:var(--muted)}
+.models .lnk{grid-column:2;grid-row:1/3;padding:12px 0}
 
 /* chiama o scrivi */
 .chiedi{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:28px 72px;align-items:center}
@@ -224,15 +223,14 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
 
 @media (max-width:1120px){
   .menu-btn{display:block}
-  .bar>.suzuki{margin-left:auto}
+  .menu-btn{margin-left:auto}
   nav.main{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 14px 24px -14px rgba(0,0,0,.35);display:none}
   nav.main.open{display:block}
   nav.main ul{flex-direction:column;gap:0;padding:4px clamp(20px,4vw,64px) 14px}
   nav.main a{font-size:20px;font-weight:600;padding:12px 0}
-  .timeline,.models{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(260px,38%);overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(var(--g)*-1);padding:0 var(--g);scroll-padding-left:var(--g);scrollbar-width:none}
-  .timeline::-webkit-scrollbar,.models::-webkit-scrollbar{display:none}
-  .tappa,.model{scroll-snap-align:start}
-  .model{grid-template-columns:minmax(0,1fr);gap:10px;align-content:start}
+  .timeline{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(260px,38%);overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(var(--g)*-1);padding:0 var(--g);scroll-padding-left:var(--g);scrollbar-width:none}
+  .timeline::-webkit-scrollbar{display:none}
+  .tappa{scroll-snap-align:start}
 }
 @media (max-width:860px){
   .hero{grid-template-columns:minmax(0,1fr)}
@@ -240,7 +238,7 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
   .hero img{min-height:0;height:auto;aspect-ratio:16/10}
   .hero-t{padding:26px 20px 32px;gap:12px}
   .cars{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .chiedi,.cd-grid,.fgrid{grid-template-columns:minmax(0,1fr)}
+  .gamma,.chiedi,.cd-grid,.fgrid{grid-template-columns:minmax(0,1fr)}
   .about{grid-template-columns:1fr 1fr;gap:20px 12px}
   .about>div{grid-column:1/-1}
   .reviews{grid-auto-columns:calc((100% - 24px)/2)}
@@ -252,7 +250,7 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
   footer.site{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
   .hero .ctas .btn{flex:1}
   .cars{grid-template-columns:minmax(0,1fr)}
-  .timeline,.models{grid-auto-columns:78%;gap:14px}
+  .timeline{grid-auto-columns:78%;gap:14px}
   .tappa .fascia{margin-right:-14px}
   .about img{height:230px}
   .reviews{grid-auto-columns:88%;gap:12px}
@@ -292,7 +290,6 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
         <li><a href="#contatti">Contatti</a></li>
       </ul>
     </nav>
-    <span class="suzuki"><img src="img/logo-suzuki.png" alt="Suzuki" width="496" height="332"></span>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   </div>
 </header>
@@ -334,14 +331,17 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
   <section class="s" id="nuovo" aria-labelledby="h-nuovo">
     <div class="wrap">
       <div class="head"><h2 id="h-nuovo">Suzuki nuove</h2></div>
-      <ul class="models">
-        <li class="model"><img src="img/modello-swift.webp" alt="Suzuki Swift Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><div><h3>Swift Hybrid</h3><p>Compatta ibrida</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Swift%20Hybrid" aria-label="Preventivo per Swift Hybrid">Preventivo</a><a class="lnk" href="cataloghi/swift-hybrid.pdf" target="_blank" rel="noopener" aria-label="Catalogo Swift Hybrid, PDF">Catalogo</a></div></div></li>
-        <li class="model"><img src="img/modello-vitara.webp" alt="Suzuki Vitara Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><div><h3>Vitara Hybrid</h3><p>SUV ibrido, anche 4x4</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Vitara%20Hybrid" aria-label="Preventivo per Vitara Hybrid">Preventivo</a><a class="lnk" href="cataloghi/vitara-hybrid.pdf" target="_blank" rel="noopener" aria-label="Catalogo Vitara Hybrid, PDF">Catalogo</a></div></div></li>
-        <li class="model"><img src="img/modello-scross.webp" alt="Suzuki S-Cross Hybrid grigia" width="600" height="316" loading="lazy" decoding="async"><div><h3>S-Cross Hybrid</h3><p>SUV ibrido, anche 4x4</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20S-Cross%20Hybrid" aria-label="Preventivo per S-Cross Hybrid">Preventivo</a><a class="lnk" href="cataloghi/s-cross-hybrid.pdf" target="_blank" rel="noopener" aria-label="Catalogo S-Cross Hybrid, PDF">Catalogo</a></div></div></li>
-        <li class="model"><img src="img/modello-evitara.webp" alt="Suzuki e VITARA verde" width="600" height="316" loading="lazy" decoding="async"><div><h3>e VITARA</h3><p>SUV elettrico</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20e%20VITARA" aria-label="Preventivo per e VITARA">Preventivo</a><a class="lnk" href="cataloghi/e-vitara.pdf" target="_blank" rel="noopener" aria-label="Catalogo e VITARA, PDF">Catalogo</a></div></div></li>
-        <li class="model"><img src="img/modello-across.webp" alt="Suzuki Across Plug-in grigio scuro" width="600" height="316" loading="lazy" decoding="async"><div><h3>Across Plug-in</h3><p>SUV ibrido plug-in</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Across%20Plug-in" aria-label="Preventivo per Across Plug-in">Preventivo</a><a class="lnk" href="cataloghi/across-plug-in.pdf" target="_blank" rel="noopener" aria-label="Catalogo Across Plug-in, PDF">Catalogo</a></div></div></li>
-        <li class="model"><img src="img/modello-ignis.webp" alt="Nuova Suzuki Ignis blu" width="220" height="116" loading="lazy" decoding="async"><div><h3>Nuova Ignis</h3><p>Elettrica, in arrivo nel 2027</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Informazioni%20nuova%20Suzuki%20Ignis">Chiedi informazioni</a></div></div></li>
-      </ul>
+      <div class="gamma">
+        <img src="img/foto-01-1360.webp" srcset="img/foto-01-640.webp 640w, img/foto-01-1360.webp 1140w" sizes="(max-width: 860px) 92vw, 46vw" width="1140" height="855" loading="lazy" decoding="async" alt="Suzuki Swift nuove nel piazzale di Faccin Auto">
+        <ul class="models">
+          <li><h3>Swift Hybrid</h3><p>Compatta ibrida</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Swift%20Hybrid" aria-label="Preventivo: Swift Hybrid">Preventivo</a></li>
+          <li><h3>Vitara Hybrid</h3><p>SUV ibrido, anche 4x4</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Vitara%20Hybrid" aria-label="Preventivo: Vitara Hybrid">Preventivo</a></li>
+          <li><h3>S-Cross Hybrid</h3><p>SUV ibrido, anche 4x4</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20S-Cross%20Hybrid" aria-label="Preventivo: S-Cross Hybrid">Preventivo</a></li>
+          <li><h3>e VITARA</h3><p>SUV elettrico</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20e%20VITARA" aria-label="Preventivo: e VITARA">Preventivo</a></li>
+          <li><h3>Across Plug-in</h3><p>SUV ibrido plug-in</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Across%20Plug-in" aria-label="Preventivo: Across Plug-in">Preventivo</a></li>
+          <li><h3>Nuova Ignis</h3><p>Elettrica, in arrivo nel 2027</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Informazioni%20Suzuki%20Nuova%20Ignis" aria-label="Informazioni: Nuova Ignis">Informazioni</a></li>
+        </ul>
+      </div>
     </div>
   </section>
 
