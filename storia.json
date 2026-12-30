@@ -2,10 +2,10 @@
   "tappe": [
     {
       "era": "Gli inizi",
-      "titolo": "San Quirico, Valdagno",
+      "titolo": "San Quirico di Valdagno",
       "luogo": "San Quirico",
       "indirizzo": "Via Fabio Filzi, 7, 36078 Valdagno VI",
-      "testo": "Renato Faccin apre con un piazzale in via Fabio Filzi.",
+      "testo": "Renato Faccin apre l’attività in via Fabio Filzi 7.",
       "foto": [
         {
           "src": "img/storia/san-quirico-1.webp",
@@ -19,10 +19,10 @@
     },
     {
       "era": "1988",
-      "titolo": "Il salone di Cornedo",
+      "titolo": "Cornedo Vicentino",
       "luogo": "Spagnago",
       "indirizzo": "Via Monte Ortigara, 75, 36073 Spagnago di Cornedo Vicentino VI",
-      "testo": "Ci si sposta in via Monte Ortigara 75. Il salone con la facciata a strisce.",
+      "testo": "L’attività si trasferisce in via Monte Ortigara 75.",
       "foto": [
         {
           "src": "img/storia/cornedo-1988-1.webp",
@@ -160,8 +160,8 @@
     },
     {
       "era": "1989",
-      "titolo": "Un video di allora",
-      "testo": "21 gennaio 1989. In salone c’era anche una Testarossa.",
+      "titolo": "Video del 21 gennaio 1989",
+      "testo": "La sede di via Monte Ortigara 75.",
       "video": {
         "src": "img/storia/cornedo-1989.mp4",
         "poster": "img/storia/cornedo-1989.webp",
@@ -171,10 +171,10 @@
     },
     {
       "era": "Oggi",
-      "titolo": "Via Monte Ortigara 72",
+      "titolo": "Cornedo Vicentino",
       "luogo": "Cornedo Vicentino",
       "indirizzo": "Via Monte Ortigara, 72, 36073 Cornedo Vicentino VI",
-      "testo": "Pochi numeri civici più in là, con Massimo.",
+      "testo": "La sede attuale in via Monte Ortigara 72.",
       "foto": [
         {
           "src": "img/storia/oggi-1.webp",
