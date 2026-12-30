@@ -129,12 +129,9 @@ section.alt{background:var(--paper)}
 .chiedi{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:28px 72px;align-items:center}
 .chiedi h2{font-size:clamp(28px,2.9vw,44px)}
 .chiedi>div>p{margin-top:14px;max-width:44ch;font-size:19px}
-.recapiti{display:grid;gap:12px}
-.recapiti .btn{min-height:68px;font-size:clamp(19px,1.7vw,24px);background-color:var(--card)}
-.recapiti .btn-red{background-color:var(--red);font-size:clamp(24px,2.2vw,32px)}
-.recapiti .btn-red:hover{background-color:var(--red-d)}
-.recapiti .btn svg{width:24px;height:24px}
-.chiedi .recapiti p{margin-top:4px;font-size:17px}
+.recapiti .btn{flex:1 1 200px;min-height:58px;font-size:18px}
+.recapiti .btn-line{background:var(--card)}
+.chiedi .recapiti p{margin-top:14px;font-size:17px}
 
 /* foto */
 .marquee{overflow:hidden;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
@@ -347,12 +344,14 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
     <div class="wrap chiedi">
       <div>
         <h2 id="h-chiedi">Cerchi un’auto nuova o usata? Vuoi vendere la tua?</h2>
-        <p>Chiama o manda una mail. Ti risponde Massimo, anche per un preventivo o una prova su strada.</p>
+        <p>Ti risponde Massimo, anche per un preventivo o una prova su strada.</p>
       </div>
       <div class="recapiti">
-        <a class="btn btn-red" href="tel:+393405759574"><svg><use href="#tel"/></svg>340 575 9574</a>
-        <a class="btn btn-line" href="mailto:wes.faccin@gmail.com"><svg><use href="#mail"/></svg>wes.faccin@gmail.com</a>
-        <p>Se preferisci, siamo anche su <a href="https://wa.me/393405759574" target="_blank" rel="noopener">WhatsApp</a>.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+393405759574"><svg><use href="#tel"/></svg>Chiama</a>
+          <a class="btn btn-line" href="mailto:wes.faccin@gmail.com"><svg><use href="#mail"/></svg>Manda una mail</a>
+        </div>
+        <p>340 575 9574, anche su <a href="https://wa.me/393405759574" target="_blank" rel="noopener">WhatsApp</a></p>
       </div>
     </div>
   </section>
