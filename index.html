@@ -7,12 +7,12 @@
 <meta name="description" content="Faccin Auto di Massimo Faccin: Suzuki Point a Cornedo Vicentino. Auto nuove Suzuki, usato di tutte le marche, permute e auto su richiesta per Valdagno, Recoaro, Trissino e Castelgomberto.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#181818" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#121820" media="(prefers-color-scheme: dark)">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Faccin Auto, Suzuki Point a Cornedo Vicentino">
-<meta property="og:description" content="Auto nuove Suzuki e usato di tutte le marche, in via Monte Ortigara 72 a Cornedo Vicentino.">
+<meta property="og:description" content="Suzuki nuove e usato di tutte le marche in via Monte Ortigara 72 a Cornedo Vicentino.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoDealer","description":"Suzuki Point: vendita auto nuove Suzuki e usato di tutte le marche","name":"Faccin Auto di Massimo Faccin","brand":"Suzuki","telephone":"+39 340 575 9574","email":"wes.faccin@gmail.com","vatID":"IT02009400249","address":{"@type":"PostalAddress","streetAddress":"Via Monte Ortigara, 72","postalCode":"36073","addressLocality":"Cornedo Vicentino","addressRegion":"VI","addressCountry":"IT"},"areaServed":["Cornedo Vicentino","Valdagno","Recoaro Terme","Trissino","Castelgomberto"],"hasMap":"https://www.google.com/maps?cid=10115834075077530295","url":"https://pierlucafaccin.github.io/faccin-auto/","image":"https://pierlucafaccin.github.io/faccin-auto/img/og-faccin-auto.jpg","logo":"https://pierlucafaccin.github.io/faccin-auto/img/logo-faccin-auto.png","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"15:30","closes":"18:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"12:00"}],"founder":{"@type":"Person","name":"Massimo Faccin"}}</script>
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://pierlucafaccin.github.io/faccin-auto/">
@@ -23,290 +23,273 @@
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Jost";font-weight:100 900;font-display:swap;src:url(fonts/jost.woff2) format("woff2")}
 @font-face{font-family:"Libre Franklin";font-weight:100 900;font-display:swap;src:url(fonts/libre-franklin.woff2) format("woff2")}
-/* I cinque colori sono quelli della facciata di via Monte Ortigara 75; il blu è quello dell'insegna. */
+/* Colori: il blu notte del logo e il rosso Suzuki. */
 :root{
-  --s1:#e2b13a; --s2:#d98a2a; --s3:#c03c1f; --s4:#a02622; --s5:#571d20;
-  --bg:#fff; --paper:#f2f2f2; --ink:#1c1c1c; --text:#3b3b3b; --muted:#666; --line:#d4d4d4;
-  --blue:#1f3a93; --btn:#1f3a93; --err:#a02622;
-  --display:"Jost","Futura","Century Gothic",sans-serif;
-  --body:"Libre Franklin","Franklin Gothic Medium",Arial,sans-serif;
-  color-scheme:light dark;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px);
+  --navy:#13233a; --red:#d1001f; --red-d:#a80019; --wa:#0f7a4a;
+  --bg:#fff; --paper:#f1f3f5; --card:#fff; --ink:#13233a; --text:#3a4452; --muted:#626d7b; --line:#d5dae0; --link:#13233a;
+  --r:10px;
+  color-scheme:light dark; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px);
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#181818;--paper:#222;--ink:#f3f3f3;--text:#cfcfcf;--muted:#a0a0a0;--line:#444;--blue:#a9b9f5;--btn:#3450b8;--err:#f08a7c}
+  :root{--navy:#0f1b2c;--red:#d8162f;--bg:#121820;--paper:#1a222c;--card:#222c38;--ink:#f1f4f7;--text:#c6ced7;--muted:#97a3b0;--line:#374352;--link:#f1f4f7;--wa:#12885a}
 }
 *,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
-body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--body);overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 68px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.55 "Libre Franklin","Franklin Gothic Medium",Arial,sans-serif;overflow-x:clip}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
 img,svg,video{max-width:100%;display:block}
 a{color:inherit;text-underline-offset:3px}
-button{font:inherit;color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
 button,a{-webkit-tap-highlight-color:transparent}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-h1,h2,h3{font-family:var(--display);color:var(--ink);font-weight:600;margin:0}
-.wrap{max-width:1560px;margin:0 auto;padding:0 clamp(24px,4vw,64px)}
-.skip{position:absolute;left:-999px;top:8px;background:var(--btn);color:#fff;padding:8px 14px;z-index:40}
-.skip:focus{left:8px}
+:focus-visible{outline:3px solid #3d7be0;outline-offset:2px}
+h1,h2,h3{color:var(--ink);font-weight:700;letter-spacing:-.018em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,2.5vw,38px);line-height:1.12}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.01em}
+p{margin:0}
 [hidden]{display:none !important}
-
+.wrap{--g:clamp(20px,4vw,64px);max-width:1440px;margin:0 auto;padding:0 var(--g)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:8px 14px;z-index:40}
+.skip:focus{left:8px}
 .logo-d{display:none}
 @media (prefers-color-scheme:dark){.logo-l{display:none}.logo-d{display:block}}
 
-/* testata */
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg)}
-.bar{display:flex;align-items:center;gap:28px;height:72px}
-.brand img{height:38px;width:auto}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:68px}
+.brand img{height:36px;width:auto}
 nav.main{margin-left:auto}
-nav.main ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav.main ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 nav.main a{display:block;padding:10px 0;font-size:16px;font-weight:500;color:var(--ink);text-decoration:none}
-nav.main a:hover{text-decoration:underline;text-decoration-thickness:2px}
-.tel{font:600 21px/1 var(--display);color:var(--ink);text-decoration:none;white-space:nowrap;padding:12px 0}
-.tel:hover{text-decoration:underline}
-.suzuki{background:#fff;padding:4px 6px;flex:none}
-.suzuki img{height:36px;width:auto}
-.menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:16px;height:44px;padding:0 16px;cursor:pointer}
+nav.main a:hover{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:7px}
+.suzuki{background:#fff;padding:4px 6px;border-radius:4px;flex:none}
+.suzuki img{height:34px;width:auto}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-weight:600;height:44px;padding:0 16px;cursor:pointer}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;font:600 16px/1.2 var(--body);text-decoration:none;border:2px solid var(--btn);border-radius:2px;cursor:pointer}
-.btn-fill{background:var(--btn);color:#fff}
-.btn-fill:hover{background:#142868;border-color:#142868}
-.btn-line{color:var(--blue);border-color:currentColor;background:none}
-.btn-line:hover{background:var(--btn);border-color:var(--btn);color:#fff}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-
-/* apertura: la facciata. --b è l'altezza di una striscia, l'insegna sta su due strisce */
-.fascia{--b:clamp(40px,4.3vw,72px);background:linear-gradient(var(--s1) 20%,var(--s2) 0 40%,var(--s3) 0 60%,var(--s4) 0 80%,var(--s5) 0) 0 0/100% calc(var(--b)*5) no-repeat var(--s5);padding-top:calc(var(--b)*2);color:#fff}
-.fascia h1{color:#fff;font-weight:600;font-size:calc(var(--b)*1.62);line-height:calc(var(--b)*2);height:calc(var(--b)*2);letter-spacing:.01em;white-space:nowrap}
-.fascia .sub{display:flex;align-items:center;justify-content:space-between;gap:12px 32px;flex-wrap:wrap;min-height:var(--b);padding:8px 0}
-.fascia .sub p{margin:0;font:500 clamp(19px,1.9vw,28px)/1.25 var(--display)}
-.fascia .btn{border-color:#fff;min-height:44px;padding:9px 20px}
-.fascia .btn-fill{background:#fff;color:var(--s5)}
-.fascia .btn-line{color:#fff}
-.fascia .btn:hover{background:var(--s1);border-color:var(--s1);color:#1c1c1c}
-.fascia :focus-visible{outline-color:#fff}
-.sede img{width:100%;height:min(54vh,42vw);min-height:260px;object-fit:cover;object-position:50% 52%}
-.intro-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:32px 56px;padding-top:44px;padding-bottom:8px}
-.intro-row .lead{margin:0;font-size:clamp(19px,1.5vw,22px);line-height:1.5;color:var(--ink);max-width:44ch}
-.intro-row h2{font-size:20px;margin:0 0 6px}
-.intro-row p{margin:0}
-.open-now{font-weight:600;color:var(--ink)}
-.open-now:empty{display:none}
-
-/* sezioni */
-section.s{padding:92px 0}
-section.alt{background:var(--paper)}
-.s h2{font-size:clamp(34px,3.5vw,54px);line-height:1.08;margin:0 0 14px;text-wrap:balance}
-.s .intro{max-width:58ch;margin:0}
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap;margin-bottom:40px}
-.head>div:first-child>:last-child{margin-bottom:0}
-.lnk{font-weight:600;color:var(--blue);background:none;border:0;padding:8px 0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 20px;font-weight:600;font-size:16px;line-height:1.2;text-decoration:none;border:1.5px solid transparent;border-radius:8px;cursor:pointer;background:none;color:var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(.88)}
+.btn-line{border-color:var(--line)}
+.btn-line:hover{border-color:var(--ink)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.lnk{font-weight:600;color:var(--link);background:none;border:0;padding:8px 0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px}
 .lnk:hover{text-decoration-thickness:3px}
 
-.servizi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 64px}
-.servizi dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);column-gap:40px}
-.servizi dt,.servizi dd{border-top:1px solid var(--line);padding:20px 0 22px;margin:0}
-.servizi dt{font:600 25px/1.2 var(--display);color:var(--ink)}
-.servizi dd p{margin:0 0 4px;max-width:52ch}
+/* apertura: testo sul blu del logo, foto mai più larga della sua risoluzione */
+.hero{background:var(--navy);color:#dbe2ea;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+.hero-t{padding:56px 48px 56px calc(max(0px,(100vw - 1440px)/2) + clamp(20px,4vw,64px));display:flex;flex-direction:column;justify-content:center;gap:18px}
+.hero h1{color:#fff;font-size:clamp(34px,3.7vw,60px);line-height:1.06}
+.hero-t>p{font-size:clamp(17px,1.25vw,20px);max-width:40ch}
+.hero .ctas{margin-top:8px}
+.hero .btn-line{color:#fff;border-color:rgba(255,255,255,.45)}
+.hero .btn-line:hover{border-color:#fff}
+.hero .stato-ora{font-size:16px;margin-top:6px}
+.stato-ora b{color:#fff;font-weight:600}
+.hero picture,.hero img{width:100%;height:100%}
+.hero img{object-fit:cover;min-height:380px;max-height:600px}
 
-/* foto del salone */
-#vetrina{padding:0 0 92px}
-.marquee{overflow:hidden;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
-.marquee.drag{cursor:grabbing}
-.track{display:flex;gap:6px;width:max-content;will-change:transform}
-.ph{flex:none;height:clamp(230px,24vw,400px);aspect-ratio:4/3;border:0;padding:0;background:var(--paper);cursor:zoom-in}
-.ph img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
-
-/* gamma */
-.models{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px;list-style:none;margin:0;padding:0}
-.model{display:flex;flex-direction:column}
-.model img{width:100%;height:auto;margin-bottom:14px}
-.model h3{font-size:25px;line-height:1.15}
-.model .tipo{margin:0 0 8px;color:var(--muted);font-size:16px}
-.model p{margin:0 0 12px;font-size:16px}
-.model .lnk{align-self:flex-start;font-size:16px;padding:6px 0}
-.model .lnk:first-of-type{margin-top:auto}
+section.s{padding:76px 0}
+section.alt{background:var(--paper)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px 40px;flex-wrap:wrap;margin-bottom:28px}
+.head p{margin-top:8px;max-width:60ch}
 
 /* usato */
-.filters{display:flex;flex-wrap:wrap;gap:4px 24px}
-.filters button{background:none;border:0;border-bottom:3px solid transparent;padding:9px 0;min-height:44px;font-weight:500;color:var(--text);cursor:pointer}
-.filters button[aria-pressed="true"]{border-color:var(--s3);color:var(--ink);font-weight:600}
-.cars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 32px;list-style:none;margin:0;padding:0}
-.car{cursor:pointer}
-.car-pic{position:relative;aspect-ratio:4/3;background:var(--line);margin-bottom:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:8px 16px;min-height:44px;font-weight:500;font-size:16px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0}
+.car{position:relative;background:var(--card);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.car-pic{position:relative;aspect-ratio:3/2;overflow:hidden;background:var(--line)}
 .car-pic img{width:100%;height:100%;object-fit:cover}
-.stato{position:absolute;left:0;top:0;background:var(--ink);color:var(--bg);font-weight:600;font-size:15px;padding:5px 12px}
-.stato.res{background:var(--s1);color:#1c1c1c}
-.car h3{font-size:27px;line-height:1.15}
-.car p{margin:0}
-.car .dati{color:var(--ink);margin:6px 0 4px}
-.empty{max-width:54ch}
-.empty h3{font-size:28px}
-.empty p{margin:6px 0 20px}
+.stato{position:absolute;left:12px;top:12px;background:#fff;color:#13233a;font-weight:600;font-size:14px;border-radius:6px;padding:4px 10px}
+.stato.res{background:#ffd24a}
+.car-b{padding:16px 18px 18px;display:grid;gap:3px}
+.car h3 button{all:unset;cursor:pointer}
+.car h3 button::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.car h3 button:focus-visible::after{outline:3px solid #3d7be0;outline-offset:-3px}
+.car:hover h3{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
+.car .ver{color:var(--muted);font-size:16px}
+.car dl,.cd-info dl{margin:0;display:grid}
+.car dl{grid-template-columns:repeat(4,auto);justify-content:space-between;gap:0 12px;border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
+.car dt{font-size:14px;color:var(--muted);grid-row:1}
+.car dd{margin:0;font-weight:600;color:var(--ink);font-size:16px;white-space:nowrap}
+.empty{background:var(--card);border-radius:var(--r);padding:28px}
+.empty p{margin:6px 0 18px}
+
+/* gamma */
+.models{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.model{background:var(--paper);border-radius:var(--r);padding:18px 18px 14px;display:flex;flex-direction:column}
+.model img{width:100%;height:auto;margin-bottom:14px}
+.model p{font-size:16px;color:var(--muted);margin-bottom:10px}
+.model .azioni{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px}
+.model .lnk{font-size:16px}
+
+/* richiesta */
+.chiedi{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px 72px;align-items:start}
+.chiedi>div>p{margin-top:10px;max-width:40ch}
+.chiedi .ctas{margin-top:20px}
+#ask{background:var(--card);border-radius:var(--r);padding:26px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 16px}
+#ask fieldset{grid-column:1/-1;border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#ask legend{padding:0;margin-bottom:8px;font-weight:600;color:var(--ink)}
+.scelta input{position:absolute;opacity:0}
+.scelta{position:relative;display:grid;place-items:center;text-align:center;min-height:52px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;font-weight:600;font-size:16px;line-height:1.2;color:var(--ink);cursor:pointer}
+.scelta:hover{border-color:var(--ink)}
+.scelta:has(:checked){background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.scelta:has(:focus-visible){outline:3px solid #3d7be0;outline-offset:2px}
+.f{display:grid;gap:6px;font-weight:600;color:var(--ink);grid-column:span 3;font-size:16px}
+.f.w{grid-column:1/-1}.f.t{grid-column:span 2}
+.f small{font-weight:400;color:var(--muted);font-size:inherit}
+.f input,.f select,.f textarea{width:100%;font-weight:400;background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;min-height:48px;font-size:17px}
+.f textarea{field-sizing:content;min-height:84px;max-height:240px;resize:vertical}
+#ask .ctas{grid-column:1/-1;margin:0}
+#ask .nota{grid-column:1/-1;font-size:15px;color:var(--muted)}
+
+/* foto */
+.marquee{overflow:hidden;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+.marquee.drag{cursor:grabbing}
+.track{display:flex;gap:10px;width:max-content;will-change:transform}
+.ph{flex:none;height:clamp(190px,17vw,260px);aspect-ratio:4/3;border:0;padding:0;border-radius:var(--r);overflow:hidden;background:var(--paper);cursor:zoom-in}
+.ph img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
 
 /* chi siamo */
-.about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:40px 72px;align-items:start}
-.about .portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
-.about p{max-width:58ch;margin:0 0 16px}
-.about .jimny{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 40%;margin-top:36px}
-.facts{margin:26px 0 28px;max-width:58ch}
-.facts div{display:grid;grid-template-columns:minmax(0,11ch) minmax(0,1fr);gap:18px;align-items:baseline;border-top:1px solid var(--line);padding:10px 0}
-.facts dt{font:600 27px/1.2 var(--display);color:var(--ink)}
-.facts dd{margin:0}
+.about{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:32px 48px;align-items:center}
+.about img{width:100%;height:clamp(300px,29vw,420px);object-fit:cover;border-radius:var(--r)}
+.about .portrait{object-position:50% 15%}
+.about .jimny{object-position:62% 40%}
+.about p{margin:12px 0 0;max-width:46ch}
+.about .ctas{margin-top:22px}
 
-/* storia: le strisce della facciata fanno da linea del tempo */
-.timeline{position:relative;list-style:none;margin:0;padding:0 0 0 66px;display:grid;gap:84px}
-.timeline::before{content:"";position:absolute;left:0;top:0;bottom:0;width:30px;background:linear-gradient(90deg,var(--s1) 20%,var(--s2) 0 40%,var(--s3) 0 60%,var(--s4) 0 80%,var(--s5) 0)}
-.tappa{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 64px;align-items:start}
-.tappa .era{display:block;font:600 clamp(40px,4.6vw,72px)/1 var(--display);color:var(--ink);margin:-.08em 0 12px}
-.tappa h3{font-size:27px;line-height:1.2;margin:0 0 8px}
-.tappa p{margin:0 0 10px;max-width:48ch}
-.tappa .where{font-size:16px;color:var(--muted)}
-.media{margin:0}
-.media figcaption{font-size:15px;color:var(--muted);margin-top:8px}
-.media button{display:block;width:100%;padding:0;border:0;background:var(--line);cursor:zoom-in}
-.media .big img{width:100%;aspect-ratio:3/2;object-fit:cover}
-.media .strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:6px}
-.media .strip img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.media .due{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.media .due img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.media .lnk{display:inline-block;width:auto;background:none;cursor:pointer;padding:10px 0 0}
-.film{position:relative;max-width:720px;background:#000}
-.film video{width:100%;height:auto;aspect-ratio:456/360}
-.film .play{position:absolute;left:0;bottom:0;width:auto;display:inline-flex;align-items:center;gap:12px;background:var(--s1);color:#1c1c1c;font:600 18px/1 var(--body);padding:17px 22px;cursor:pointer}
-.film .play:hover{background:#fff}
-.film .play svg{width:16px;height:18px}
+/* storia: qui, e solo qui, le strisce della vecchia facciata */
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.tappa{display:flex;flex-direction:column}
+.tappa .era{order:-2;font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--ink);line-height:1;padding-bottom:12px}
+.tappa .fascia{order:-1;height:15px;margin-right:-24px;margin-bottom:18px;background:linear-gradient(#e2b13a 20%,#d98a2a 0 40%,#c03c1f 0 60%,#a02622 0 80%,#571d20 0)}
+.tappa:last-child .fascia{margin-right:0}
+.media{position:relative;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;background:#000;margin-bottom:14px}
+.media img,.media video{width:100%;height:100%;object-fit:cover}
+.media button{position:absolute;inset:0;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
+.media .et{position:absolute;left:10px;bottom:10px;display:inline-flex;align-items:center;gap:8px;background:#fff;color:#13233a;font-weight:600;font-size:15px;border-radius:6px;padding:7px 12px;pointer-events:none}
+.media .et svg{width:11px;height:12px}
+.tappa p{margin-top:5px;font-size:16px}
+.tappa .where{font-size:15px;color:var(--muted);margin-top:8px;align-self:flex-start;padding:4px 0}
 
 /* recensioni */
-.voto{margin:0}
-.voto b{font:600 1.35em/1 var(--display);color:var(--ink)}
 .rev-nav{display:flex;gap:8px}
-.arrow{width:48px;height:48px;display:grid;place-items:center;background:none;border:1px solid var(--line);color:var(--ink);cursor:pointer}
-.arrow:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.arrow{width:46px;height:46px;display:grid;place-items:center;background:none;border:1.5px solid var(--line);border-radius:8px;color:var(--ink);cursor:pointer}
+.arrow:hover{border-color:var(--ink)}
 .arrow svg{width:20px;height:20px}
-.reviews{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 96px)/3);gap:48px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:0;padding:0;scrollbar-width:none}
+.reviews{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:0;padding:0;scrollbar-width:none}
 .reviews::-webkit-scrollbar{display:none}
-.rev{scroll-snap-align:start}
-.stars{display:flex;gap:2px;color:var(--s2);margin-bottom:12px}
-.stars svg{width:19px;height:19px}
-.rev blockquote{margin:0 0 14px;color:var(--ink);font-size:19px;line-height:1.5}
-.rev p{margin:0;font-size:16px;color:var(--muted)}
+.rev{scroll-snap-align:start;background:var(--paper);border-radius:var(--r);padding:20px 22px}
+.stars{display:flex;gap:2px;color:#e39a00;margin-bottom:10px}
+.stars svg{width:18px;height:18px}
+.rev blockquote{margin:0 0 10px;color:var(--ink)}
+.rev p{font-size:15px;color:var(--muted)}
 .rev p b{color:var(--ink);font-weight:600}
-.write{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:44px}
+#recensioni .ctas{margin-top:24px;align-items:center;gap:10px 24px}
 
-/* contatti */
-footer.site{background:linear-gradient(var(--s1) 20%,var(--s2) 0 40%,var(--s3) 0 60%,var(--s4) 0 80%,var(--s5) 0) 0 0/100% 60px no-repeat var(--s5);color:#eadcdc;padding:116px 0 calc(30px + env(safe-area-inset-bottom,0px))}
-footer.site h2{color:#fff;font-size:clamp(34px,3.5vw,54px);line-height:1.08;margin:0 0 8px}
-footer.site h3{color:#fff;font-size:22px;margin:0 0 8px}
-footer.site p{margin:0}
+footer.site{background:var(--navy);color:#c5ced9;padding:56px 0 calc(28px + env(safe-area-inset-bottom,0px))}
+footer.site h2{color:#fff;font-size:20px;margin-bottom:10px;letter-spacing:-.01em}
 footer.site a{color:#fff}
-footer.site :focus-visible{outline-color:#fff}
-.fgrid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr) minmax(0,1.15fr);gap:44px 64px}
-.bigtel{display:inline-block;font:600 clamp(42px,5.4vw,84px)/1.1 var(--display);text-decoration:none;white-space:nowrap}
-.bigtel:hover{text-decoration:underline;text-decoration-thickness:4px}
-.mail{display:inline-block;padding:10px 0;font-size:19px}
-.fgrid .map{display:inline-block;padding:10px 0}
-.hours{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:0 0 10px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.2fr);gap:36px 56px}
+.fgrid a{display:inline-block;padding:7px 0}
+.fgrid .tel{font-size:28px;font-weight:700;letter-spacing:-.01em;text-decoration:none;padding:0}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:0 0 8px}
 .hours dt,.hours dd{margin:0}
 .hours dd{color:#fff}
-footer.site .open-now{color:#fff}
-footer.site .hnote{font-size:15px;margin-top:8px}
-.legal{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px 40px;margin-top:64px;font-size:15px}
-.legal img{height:36px;width:auto;margin-bottom:12px}
+.legal{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px 40px;margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);font-size:15px}
 
-/* finestre */
+/* barra fissa sul telefono */
+.dock{display:none}
+
+/* finestre: entrata e uscita con @starting-style */
+dialog{border:0;padding:0;color:var(--text);opacity:0;translate:0 14px;transition:opacity .22s,translate .22s,overlay .22s allow-discrete,display .22s allow-discrete}
+dialog[open]{opacity:1;translate:0 0}
+@starting-style{dialog[open]{opacity:0;translate:0 14px}}
 dialog:modal{overscroll-behavior:contain}
-dialog::backdrop{overflow:hidden;overscroll-behavior:contain;touch-action:none;background:rgba(0,0,0,.86)}
-dialog.lb{border:0;padding:0;background:none;max-width:min(94vw,1200px);width:100%;overflow:hidden}
+dialog::backdrop{overflow:hidden;overscroll-behavior:contain;touch-action:none;background:rgba(8,14,22,.84)}
+dialog.lb{background:none;max-width:min(94vw,1200px);width:100%;overflow:hidden}
 .lb-inner{position:relative}
 .lb img{width:100%;max-height:82vh;object-fit:contain}
-.lb p{color:#fff;text-align:center;margin:12px 0 0}
+.lb p{color:#fff;text-align:center;margin-top:12px}
 .lb,.cd-gal{-webkit-user-select:none;user-select:none}
 .lb img,.cd-gal img{-webkit-user-drag:none}
-.lb .arrow,.cd-gal .arrow,.cd-close{position:absolute;background:#fff;color:#1c1c1c;border:0}
-.lb .arrow:hover,.cd-gal .arrow:hover,.cd-close:hover{background:var(--s1);color:#1c1c1c}
-.lb .prev,.lb .next,.cd-gal .prev,.cd-gal .next{top:calc(50% - 24px)}
-.prev{left:0}.next{right:0}
-.lb .close,.cd-close{top:0;right:0;z-index:2}
-dialog.cd{border:0;padding:0;background:var(--bg);color:var(--text);width:min(1040px,94vw);max-height:92vh;overflow:auto}
+.lb .arrow,.cd-gal .arrow,.cd-close{position:absolute;background:#fff;color:#13233a;border:0}
+.prev,.next{top:calc(50% - 23px)}
+.prev{left:10px}.next{right:10px}
+.lb .close,.cd-close{top:10px;right:10px;z-index:2}
+dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-height:92vh;overflow:auto}
 .cd-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 .cd-main{aspect-ratio:4/3;width:100%;object-fit:cover}
-.cd-thumbs{display:flex;gap:6px;padding-top:6px;overflow-x:auto}
-.cd-thumbs button{flex:none;width:84px;aspect-ratio:4/3;padding:0;border:0;border-bottom:4px solid transparent;cursor:pointer;background:none}
-.cd-thumbs button[aria-current="true"]{border-color:var(--s3)}
+.cd-thumbs{display:flex;gap:6px;padding:6px;overflow-x:auto}
+.cd-thumbs button{flex:none;width:84px;aspect-ratio:4/3;padding:0;border:0;border-radius:6px;overflow:hidden;cursor:pointer;background:none;opacity:.6}
+.cd-thumbs button[aria-current="true"]{opacity:1;box-shadow:0 0 0 2px var(--red)}
 .cd-thumbs img{width:100%;height:100%;object-fit:cover}
-.cd-info{padding:30px 32px;display:flex;flex-direction:column;gap:14px}
-.cd-info h3{font-size:34px;line-height:1.1;padding-right:40px}
-.cd-info p{margin:0}
-.cd-info dl{display:grid;grid-template-columns:auto 1fr;gap:5px 20px;margin:0}
+.cd-info{padding:26px 28px;display:flex;flex-direction:column;gap:12px}
+.cd-info h3{font-size:28px;line-height:1.12;padding-right:44px}
+.cd-info dl{grid-template-columns:auto 1fr;gap:5px 20px}
 .cd-info dt{color:var(--muted)}
-.cd-info dd{margin:0;color:var(--ink)}
-.cd-info .ctas{margin-top:auto;padding-top:8px}
+.cd-info dd{margin:0;color:var(--ink);font-weight:500}
+.cd-info .ctas{margin-top:auto;padding-top:10px}
 
-@media (max-width:1180px){
+@media (max-width:1120px){
   .menu-btn{display:block}
-  .bar>.tel{order:1;margin-left:auto}
-  .bar>.suzuki{order:0}
-  .menu-btn{order:2;margin-left:0}
-  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:6px solid var(--s3);display:none}
+  .bar>.suzuki{margin-left:auto}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 14px 24px -14px rgba(0,0,0,.35);display:none}
   nav.main.open{display:block}
-  nav.main ul{flex-direction:column;gap:0;padding:4px clamp(24px,4vw,64px) 16px}
-  nav.main a{font:600 24px/1.2 var(--display);padding:12px 0}
-  .models{grid-template-columns:repeat(3,minmax(0,1fr))}
+  nav.main ul{flex-direction:column;gap:0;padding:4px clamp(20px,4vw,64px) 14px}
+  nav.main a{font-size:20px;font-weight:600;padding:12px 0}
+  .timeline,.models{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(260px,38%);overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(var(--g)*-1);padding:0 var(--g);scroll-padding-left:var(--g);scrollbar-width:none}
+  .timeline::-webkit-scrollbar,.models::-webkit-scrollbar{display:none}
+  .tappa,.model{scroll-snap-align:start}
 }
-@media (max-width:900px){
-  .intro-row{grid-template-columns:1fr 1fr}
-  .intro-row .lead{grid-column:1/-1}
-  .servizi,.about,.tappa,.fgrid,.cd-grid{grid-template-columns:minmax(0,1fr)}
+@media (max-width:860px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .hero picture{order:-1}
+  .hero img{min-height:0;height:auto;aspect-ratio:16/10}
+  .hero-t{padding:26px 20px 32px;gap:12px}
   .cars{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .reviews{grid-auto-columns:calc((100% - 32px)/2);gap:32px}
-  .cd-info{padding:24px}
+  .chiedi,.cd-grid,.fgrid{grid-template-columns:minmax(0,1fr)}
+  .about{grid-template-columns:1fr 1fr;gap:20px 12px}
+  .about>div{grid-column:1/-1}
+  .reviews{grid-auto-columns:calc((100% - 24px)/2)}
   .cd-info h3{padding-right:0}
+  .cd-info{padding:20px}
 }
-@media (max-width:640px){
-  section.s{padding:68px 0}
-  #vetrina{padding-bottom:68px}
-  .bar{gap:14px}
-  .bar>.tel,.bar>.suzuki{display:none}
-  .menu-btn{margin-left:auto}
-  .brand img{height:34px}
-  .fascia h1{font-size:min(calc(var(--b)*1.62),16.4vw)}
-  .fascia .sub{padding:9px 0 20px}
-  .fascia .ctas{width:100%}
-  .fascia .btn{flex:1}
-  .sede img{height:62vw}
-  .servizi dl{grid-template-columns:1fr}
-  .servizi dt{padding-bottom:6px}
-  .servizi dd{border:0;padding-top:0}
-  .models{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:74%;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px;scroll-padding-left:24px;scrollbar-width:none}
-  .models::-webkit-scrollbar{display:none}
-  .model{scroll-snap-align:start}
-  .cars{grid-template-columns:1fr}
-  .reviews{grid-auto-columns:100%}
-  .timeline{padding-left:32px;gap:60px}
-  .timeline::before{width:15px}
-  .film .play{font-size:16px;padding:14px 16px}
-  .write .btn{width:100%}
+@media (max-width:620px){
+  section.s{padding:52px 0}
+  footer.site{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+  .hero .ctas .btn{flex:1}
+  .cars{grid-template-columns:minmax(0,1fr)}
+  .timeline,.models{grid-auto-columns:78%;gap:14px}
+  .tappa .fascia{margin-right:-14px}
+  .about img{height:230px}
+  #ask{padding:18px 16px;gap:16px 12px}
+  #ask fieldset{grid-template-columns:1fr 1fr}
+  #ask .ctas .btn{flex:1 1 100%}
+  .f.t{grid-column:span 3}.f.t:first-of-type{grid-column:1/-1}
+  .reviews{grid-auto-columns:88%;gap:12px}
+  .dock{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .dock a{display:grid;justify-items:center;align-content:center;gap:3px;height:63px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none}
+  .dock svg{width:22px;height:22px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee{overflow-x:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}dialog{transition:none}.marquee{overflow-x:auto}::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none !important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#contenuto">Vai al contenuto principale</a>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M15 4l-8 8 8 8"/></symbol>
-    <symbol id="right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M9 4l8 8-8 8"/></symbol>
-    <symbol id="x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M5 5l14 14M19 5L5 19"/></symbol>
-    <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
-  </defs>
-</svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M15 4l-8 8 8 8"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M9 4l8 8-8 8"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M5 5l14 14M19 5L5 19"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.5 20.5l1.3-4.4a8.6 8.6 0 1 1 3.2 3.1z"/><path fill="currentColor" d="M9.3 7.6c.3 0 .5 0 .7.5l.7 1.6c.1.3 0 .5-.6 1.200.6 1.300 1.600 2.200 2.900 2.800.700-.9.900-1 1.200-.9l1.600.8c.4.2.4.4.3.9-.2.900-1.200 1.500-2 1.500-1 0-3.100-.8-4.600-2.300C8 12.200 7.500 10.900 7.500 9.800c0-1 .8-2.200 1.800-2.200z"/></symbol>
+</defs></svg>
 
 <header class="top" id="top">
   <div class="wrap bar">
@@ -314,12 +297,11 @@ dialog.cd{border:0;padding:0;background:var(--bg);color:var(--text);width:min(10
       <img class="logo-l" src="img/logo-faccin-auto.png" alt="Faccin Auto" width="640" height="184">
       <img class="logo-d" src="img/logo-faccin-auto-bianco.png" alt="Faccin Auto" width="640" height="184">
     </a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="main" id="nav" aria-label="Principale">
       <ul>
-        <li><a href="#servizi">Servizi</a></li>
-        <li><a href="#nuovo">Nuovo</a></li>
         <li><a href="#usato">Usato</a></li>
+        <li><a href="#nuovo">Nuovo</a></li>
+        <li><a href="#chiedi">Preventivi e permute</a></li>
         <li><a href="#chi-siamo">Chi siamo</a></li>
         <li><a href="#storia">Storia</a></li>
         <li><a href="#recensioni">Recensioni</a></li>
@@ -327,129 +309,112 @@ dialog.cd{border:0;padding:0;background:var(--bg);color:var(--text);width:min(10
       </ul>
     </nav>
     <span class="suzuki"><img src="img/logo-suzuki.png" alt="Suzuki" width="496" height="332"></span>
-    <a class="tel" href="tel:+393405759574" aria-label="Chiama 340 575 9574">340 575 9574</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   </div>
 </header>
 
 <main id="contenuto">
   <section class="hero">
-    <div class="fascia">
-      <div class="wrap">
-        <h1>Faccin Auto</h1>
-        <div class="sub">
-          <p>Suzuki Point a Cornedo Vicentino</p>
-          <div class="ctas">
-            <a class="btn btn-fill" href="#usato">Usato in salone</a>
-            <a class="btn btn-line" href="#nuovo">Gamma Suzuki</a>
-          </div>
-        </div>
+    <div class="hero-t">
+      <h1>Suzuki nuove e usato di tutte le marche</h1>
+      <p>Faccin Auto è il Suzuki Point di Cornedo Vicentino.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="#usato">Vedi l’usato</a>
+        <a class="btn btn-line" href="#nuovo">Vedi il nuovo</a>
       </div>
+      <p class="stato-ora"><b class="open-now"></b> <a href="#contatti">Orari e indirizzo</a></p>
     </div>
-    <div class="sede"><img fetchpriority="high" src="img/sede-1360.webp" srcset="img/sede-900.webp 900w, img/sede-1360.webp 1360w" sizes="100vw" width="1360" height="1020" alt="La sede di Faccin Auto in via Monte Ortigara con le auto esposte"></div>
-    <div class="wrap intro-row">
-      <p class="lead">Auto nuove Suzuki e usato di tutte le marche, per Valdagno, Recoaro, Trissino, Castelgomberto e dintorni. Vieni a vederle in salone e a provarle su strada.</p>
-      <div>
-        <h2>Orari</h2>
-        <p>Lunedì–venerdì<br><span style="white-space:nowrap">9–12, 15.30–18.30</span><br>Sabato 9–12</p>
-        <p class="open-now"></p>
-      </div>
-      <div>
-        <h2>Dove siamo</h2>
-        <p>Via Monte Ortigara 72<br>36073 Cornedo Vicentino</p>
-        <a class="lnk" href="https://www.google.com/maps/search/?api=1&query=Faccin+Auto+Via+Monte+Ortigara+72+Cornedo+Vicentino" target="_blank" rel="noopener">Apri in Google Maps</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="s" id="servizi" aria-labelledby="h-servizi">
-    <div class="wrap servizi">
-      <h2 id="h-servizi">Cosa facciamo</h2>
-      <dl>
-        <dt>Auto nuove Suzuki</dt>
-        <dd><p>Tutta la gamma: ibride, elettriche e a trazione integrale, con prova su strada e preventivo.</p><a class="lnk" href="#nuovo">Vedi la gamma</a></dd>
-        <dt>Usato di tutte le marche</dt>
-        <dd><p>Suzuki e altri marchi. Le auto vengono controllate prima della vendita e ti diciamo chilometri e storia di ognuna.</p><a class="lnk" href="#usato">Guarda l’usato</a></dd>
-        <dt>Valutazione e permuta</dt>
-        <dd><p>Porta la tua auto: la valutiamo insieme e, se vuoi, la ritiriamo in permuta.</p><a class="lnk" href="#contatti">Chiedi una valutazione</a></dd>
-        <dt>Auto su richiesta</dt>
-        <dd><p>Se cerchi un modello, un colore o un allestimento preciso, dicci quale e lo cerchiamo noi.</p><a class="lnk" href="#contatti">Dicci cosa cerchi</a></dd>
-      </dl>
-    </div>
-  </section>
-
-  <section class="s" id="vetrina" aria-labelledby="h-vetrina">
-    <div class="wrap head">
-      <div>
-        <h2 id="h-vetrina">Il salone e il piazzale</h2>
-        <p class="intro">Tocca una foto per ingrandirla.</p>
-      </div>
-      <button class="lnk" id="mqToggle" type="button">Ferma le foto</button>
-    </div>
-    <div class="marquee" id="marquee"><div class="track" id="track"></div></div>
-  </section>
-
-  <section class="s" id="nuovo" aria-labelledby="h-nuovo" style="padding-top:0">
-    <div class="wrap">
-      <div class="head">
-        <div>
-          <h2 id="h-nuovo">La gamma Suzuki</h2>
-          <p class="intro">Per prezzi, promozioni del mese e tempi di consegna chiedici un preventivo.</p>
-        </div>
-        <a class="btn btn-line" href="tel:+393405759574">Prenota una prova</a>
-      </div>
-      <ul class="models">
-        <li class="model"><img src="img/modello-swift.webp" alt="Suzuki Swift Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Swift Hybrid</h3><p class="tipo">Ibrida</p><p>Compatta, agile in città e parca nei consumi.</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Swift%20Hybrid">Chiedi un preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/NUOVA_SWIFT_HYBRID_524.pdf" target="_blank" rel="noopener">Catalogo (PDF)</a></li>
-        <li class="model"><img src="img/modello-vitara.webp" alt="Suzuki Vitara Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Vitara Hybrid</h3><p class="tipo">SUV ibrido</p><p>Anche con trazione integrale ALLGRIP.</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Vitara%20Hybrid">Chiedi un preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/VITARA-HYBRID_CATALOGO_221.pdf" target="_blank" rel="noopener">Catalogo (PDF)</a></li>
-        <li class="model"><img src="img/modello-scross.webp" alt="Suzuki S-Cross Hybrid grigia" width="600" height="316" loading="lazy" decoding="async"><h3>S-Cross Hybrid</h3><p class="tipo">SUV ibrido</p><p>Il più spazioso, per famiglia e bagagli.</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20S-Cross%20Hybrid">Chiedi un preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/SCROSS-HYBRID_CATALOGO_121.pdf" target="_blank" rel="noopener">Catalogo (PDF)</a></li>
-        <li class="model"><img src="img/modello-evitara.webp" alt="Suzuki e VITARA verde" width="600" height="316" loading="lazy" decoding="async"><h3>e VITARA</h3><p class="tipo">SUV elettrico</p><p>Il primo SUV Suzuki solo elettrico.</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20e%20VITARA">Chiedi un preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/EVITARA_CATALOGO_426.pdf" target="_blank" rel="noopener">Catalogo (PDF)</a></li>
-        <li class="model"><img src="img/modello-across.webp" alt="Suzuki Across Plug-in grigio scuro" width="600" height="316" loading="lazy" decoding="async"><h3>Across Plug-in</h3><p class="tipo">SUV ibrido plug-in</p><p>In elettrico a batteria carica, in ibrido quando serve.</p><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Across%20Plug-in">Chiedi un preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2026/07/ITA01-CACRO-826.pdf" target="_blank" rel="noopener">Catalogo (PDF)</a></li>
-      </ul>
-    </div>
+    <picture>
+      <source type="image/avif" srcset="img/sede-hero-800.avif 800w, img/sede-hero-1360.avif 1360w" sizes="(max-width: 860px) 100vw, 52vw">
+      <img fetchpriority="high" src="img/sede-hero-1360.webp" srcset="img/sede-hero-800.webp 800w, img/sede-hero-1360.webp 1360w" sizes="(max-width: 860px) 100vw, 52vw" width="1360" height="850" alt="La sede di Faccin Auto in via Monte Ortigara, con le auto esposte davanti alle vetrine">
+    </picture>
   </section>
 
   <section class="s alt" id="usato" aria-labelledby="h-usato">
     <div class="wrap">
       <div class="head">
-        <div>
-          <h2 id="h-usato">Usato in salone</h2>
-          <p class="intro" id="usatoInfo">Usato di tutte le marche, da vedere in via Monte Ortigara.</p>
-        </div>
+        <h2 id="h-usato">Usato in salone</h2>
         <div class="filters" id="usatoFilters" role="group" aria-label="Filtra per alimentazione"></div>
       </div>
       <ul class="cars" id="cars" aria-live="polite"></ul>
       <div class="empty" id="usatoEmpty" hidden>
         <h3>Stiamo aggiornando l’elenco</h3>
-        <p>Le auto usate cambiano spesso: chiamaci e ti diciamo cosa c’è in salone oggi.</p>
-        <a class="btn btn-fill" href="tel:+393405759574">Chiama 340 575 9574</a>
+        <p>Chiamaci e ti diciamo cosa c’è in salone oggi.</p>
+        <a class="btn btn-red" href="tel:+393405759574">Chiama 340 575 9574</a>
       </div>
     </div>
+  </section>
+
+  <section class="s" id="nuovo" aria-labelledby="h-nuovo">
+    <div class="wrap">
+      <div class="head"><h2 id="h-nuovo">Suzuki nuove</h2></div>
+      <ul class="models">
+        <li class="model"><img src="img/modello-swift.webp" alt="Suzuki Swift Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Swift Hybrid</h3><p>Compatta ibrida</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="Swift Hybrid" aria-label="Preventivo per Swift Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/NUOVA_SWIFT_HYBRID_524.pdf" target="_blank" rel="noopener" aria-label="Catalogo Swift Hybrid, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-vitara.webp" alt="Suzuki Vitara Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Vitara Hybrid</h3><p>SUV ibrido, anche 4x4</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="Vitara Hybrid" aria-label="Preventivo per Vitara Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/VITARA-HYBRID_CATALOGO_221.pdf" target="_blank" rel="noopener" aria-label="Catalogo Vitara Hybrid, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-scross.webp" alt="Suzuki S-Cross Hybrid grigia" width="600" height="316" loading="lazy" decoding="async"><h3>S-Cross Hybrid</h3><p>SUV ibrido, il più spazioso</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="S-Cross Hybrid" aria-label="Preventivo per S-Cross Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/SCROSS-HYBRID_CATALOGO_121.pdf" target="_blank" rel="noopener" aria-label="Catalogo S-Cross Hybrid, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-evitara.webp" alt="Suzuki e VITARA verde" width="600" height="316" loading="lazy" decoding="async"><h3>e VITARA</h3><p>SUV elettrico</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="e VITARA" aria-label="Preventivo per e VITARA">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/EVITARA_CATALOGO_426.pdf" target="_blank" rel="noopener" aria-label="Catalogo e VITARA, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-across.webp" alt="Suzuki Across Plug-in grigio scuro" width="600" height="316" loading="lazy" decoding="async"><h3>Across Plug-in</h3><p>SUV ibrido plug-in</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="Across Plug-in" aria-label="Preventivo per Across Plug-in">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2026/07/ITA01-CACRO-826.pdf" target="_blank" rel="noopener" aria-label="Catalogo Across Plug-in, PDF">Catalogo</a></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="s alt" id="chiedi" aria-labelledby="h-chiedi">
+    <div class="wrap chiedi">
+      <div>
+        <h2 id="h-chiedi">Cosa ti serve?</h2>
+        <p>Preventivi, prove su strada, permute, auto da cercare. Compila quello che sai, il messaggio si scrive da solo.</p>
+        <div class="ctas"><a class="btn btn-line" href="tel:+393405759574"><svg><use href="#tel"/></svg>340 575 9574</a></div>
+      </div>
+      <form id="ask" autocomplete="on">
+        <fieldset>
+          <legend>Mi interessa</legend>
+          <label class="scelta"><input type="radio" name="tipo" value="nuova" checked>Una Suzuki nuova</label>
+          <label class="scelta"><input type="radio" name="tipo" value="usata">Un’auto usata</label>
+          <label class="scelta"><input type="radio" name="tipo" value="permuta">Valutare la mia</label>
+          <label class="scelta"><input type="radio" name="tipo" value="cerco">Farne cercare una</label>
+        </fieldset>
+        <label class="f w" data-per="nuova">Modello<select name="modello"><option value="">Non ho ancora scelto</option><option>Swift Hybrid</option><option>Vitara Hybrid</option><option>S-Cross Hybrid</option><option>e VITARA</option><option>Across Plug-in</option></select></label>
+        <label class="f w" data-per="usata">Auto<select name="usata" id="askUsata"><option value="">Non ho ancora scelto</option></select></label>
+        <label class="f t" data-per="permuta">Marca e modello<input name="auto" placeholder="Fiat Panda"></label>
+        <label class="f t" data-per="permuta">Anno<input name="anno" inputmode="numeric" maxlength="4"></label>
+        <label class="f t" data-per="permuta">Chilometri<input name="km" inputmode="numeric" maxlength="9"></label>
+        <label class="f w" data-per="cerco">Che auto cerchi?<input name="cerco" placeholder="un Jimny verde, anche usato"></label>
+        <label class="f w"><span>Altro da dirci <small>(facoltativo)</small></span><textarea name="note" rows="2"></textarea></label>
+        <label class="f w"><span>Il tuo nome <small>(facoltativo)</small></span><input name="nome" autocomplete="name"></label>
+        <div class="ctas">
+          <a class="btn btn-wa" id="askWa" href="https://wa.me/393405759574" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Scrivi su WhatsApp</a>
+          <a class="btn btn-line" id="askMail" href="mailto:wes.faccin@gmail.com">Scrivi per email</a>
+        </div>
+        <p class="nota">Si apre la tua app con il messaggio pronto: lo rileggi e lo invii tu.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="s" id="vetrina" aria-labelledby="h-vetrina" style="padding-bottom:0">
+    <div class="wrap head">
+      <h2 id="h-vetrina">Il salone e il piazzale</h2>
+      <button class="lnk" id="mqToggle" type="button">Ferma le foto</button>
+    </div>
+    <div class="marquee" id="marquee"><div class="track" id="track"></div></div>
   </section>
 
   <section class="s" id="chi-siamo" aria-labelledby="h-chi">
     <div class="wrap about">
       <img class="portrait" src="img/massimo-faccin.webp" alt="Massimo Faccin, titolare di Faccin Auto" loading="lazy" decoding="async">
+      <img class="jimny" src="img/massimo-faccin-jimny.webp" alt="Massimo Faccin accanto a una Suzuki Jimny" loading="lazy" decoding="async">
       <div>
         <h2 id="h-chi">Massimo Faccin</h2>
-        <p>Faccin Auto è un’attività di famiglia. L’ha aperta Renato Faccin a San Quirico di Valdagno, nel 1988 si è spostata a Cornedo Vicentino e oggi la porta avanti Massimo.</p>
-        <p>Chi ti fa provare l’auto è la stessa persona che la prepara, te la consegna e ti risponde al telefono se hai bisogno.</p>
-        <dl class="facts">
-          <div><dt>40+</dt><dd>anni di attività</dd></div>
-          <div><dt>2</dt><dd>generazioni, Renato e Massimo</dd></div>
-          <div><dt>Suzuki</dt><dd>Point ufficiale</dd></div>
-        </dl>
-        <div class="ctas"><a class="btn btn-fill" href="tel:+393405759574">Chiama Massimo</a></div>
-        <img class="jimny" src="img/massimo-faccin-jimny.webp" alt="Massimo Faccin accanto a una Suzuki Jimny nel piazzale" loading="lazy" decoding="async">
+        <p>In salone trovi lui, prima e dopo l’acquisto. Porta avanti l’attività aperta da Renato Faccin a San Quirico di Valdagno.</p>
+        <p><b>40+ anni di attività</b>, dal 1988 a Cornedo Vicentino.</p>
+        <div class="ctas"><a class="btn btn-red" href="tel:+393405759574"><svg><use href="#tel"/></svg>Chiama Massimo</a></div>
       </div>
     </div>
   </section>
 
   <section class="s alt" id="storia" aria-labelledby="h-storia">
     <div class="wrap">
-      <div class="head"><div>
-        <h2 id="h-storia">Un viaggio nel tempo</h2>
-        <p class="intro">Dal piazzale di San Quirico a via Monte Ortigara. Le strisce qui a fianco sono quelle della facciata di allora.</p>
-      </div></div>
-      <ol class="timeline" id="timeline"></ol>
+      <div class="head"><h2 id="h-storia">Un viaggio nel tempo</h2></div>
+      <ol class="timeline" id="timeline" tabindex="0" aria-label="Le tappe di Faccin Auto"></ol>
     </div>
   </section>
 
@@ -458,7 +423,7 @@ dialog.cd{border:0;padding:0;background:var(--bg);color:var(--text);width:min(10
       <div class="head">
         <div>
           <h2 id="h-rec">Dicono di noi</h2>
-          <p class="voto"><b id="revScore">4,8</b> su 5, <span id="revCount">23 recensioni su Google</span></p>
+          <p><b id="revScore">4,8</b> su 5, <span id="revCount">23 recensioni su Google</span></p>
         </div>
         <div class="rev-nav">
           <button class="arrow" id="rPrev" type="button" aria-label="Recensione precedente"><svg><use href="#left"/></svg></button>
@@ -466,9 +431,8 @@ dialog.cd{border:0;padding:0;background:var(--bg);color:var(--text);width:min(10
         </div>
       </div>
       <ul class="reviews" id="reviews"></ul>
-      <div class="write">
-        <a class="btn btn-fill" id="reviewLink" href="https://www.google.com/maps?cid=10115834075077530295" target="_blank" rel="noopener">Lasciaci una recensione su Google</a>
-        <a class="lnk" href="https://www.google.com/maps?cid=10115834075077530295" target="_blank" rel="noopener">Leggile tutte su Google</a>
+      <div class="ctas">
+        <a class="btn btn-line" id="reviewLink" href="https://www.google.com/maps?cid=10115834075077530295" target="_blank" rel="noopener">Lasciaci una recensione su Google</a>
       </div>
     </div>
   </section>
@@ -478,36 +442,38 @@ dialog.cd{border:0;padding:0;background:var(--bg);color:var(--text);width:min(10
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <h2>Passa a trovarci o chiamaci</h2>
-        <a class="bigtel" href="tel:+393405759574">340 575 9574</a><br>
-        <a class="mail" href="mailto:wes.faccin@gmail.com">wes.faccin@gmail.com</a>
+        <h2>Contatti</h2>
+        <a class="tel" href="tel:+393405759574">340 575 9574</a><br>
+        <a href="https://wa.me/393405759574" target="_blank" rel="noopener">WhatsApp</a><br>
+        <a href="mailto:wes.faccin@gmail.com">wes.faccin@gmail.com</a>
       </div>
       <div>
-        <h3>Dove siamo</h3>
+        <h2>Dove siamo</h2>
         <p>Via Monte Ortigara 72<br>36073 Cornedo Vicentino (VI)</p>
-        <a class="map" href="https://www.google.com/maps/search/?api=1&query=Faccin+Auto+Via+Monte+Ortigara+72+Cornedo+Vicentino" target="_blank" rel="noopener">Indicazioni stradali</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Faccin+Auto+Via+Monte+Ortigara+72+Cornedo+Vicentino" target="_blank" rel="noopener">Indicazioni stradali</a>
       </div>
       <div>
-        <h3>Orari</h3>
+        <h2>Orari</h2>
         <dl class="hours">
           <dt>Lunedì–venerdì</dt><dd>9–12 e 15.30–18.30</dd>
           <dt>Sabato</dt><dd>9–12</dd>
           <dt>Domenica</dt><dd>chiuso</dd>
         </dl>
-        <p class="open-now"></p>
-        <p class="hnote">Eventuali variazioni sono comunicate in sede e su questo sito.</p>
+        <p>Eventuali variazioni sono comunicate in sede e su questo sito.</p>
       </div>
     </div>
     <div class="legal">
-      <div>
-        <img src="img/logo-faccin-auto-bianco.png" alt="Faccin Auto" width="640" height="184" loading="lazy">
-        <p>© 2026 Faccin Auto di Massimo Faccin, P.IVA 02009400249</p>
-        <p>Suzuki e i nomi dei modelli sono marchi dei rispettivi titolari.</p>
-      </div>
+      <p>© 2026 Faccin Auto di Massimo Faccin, P.IVA 02009400249.<br>Suzuki e i nomi dei modelli sono marchi dei rispettivi titolari.</p>
       <a href="privacy.html">Privacy e note legali</a>
     </div>
   </div>
 </footer>
+
+<nav class="dock" aria-label="Contatti rapidi">
+  <a href="tel:+393405759574"><svg><use href="#tel"/></svg>Chiama</a>
+  <a href="https://wa.me/393405759574" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Faccin+Auto+Via+Monte+Ortigara+72+Cornedo+Vicentino" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Indicazioni</a>
+</nav>
 
 <dialog class="cd" id="cd" closedby="any" aria-label="Dettagli auto">
   <button class="arrow cd-close" id="cdClose" type="button" aria-label="Chiudi"><svg><use href="#x"/></svg></button>
@@ -565,6 +531,10 @@ async function loadJSON(url){
   if (location.protocol === "file:") return null;
   try { const r = await fetch(url, {cache: "no-cache"}); if (!r.ok) return null; return await r.json(); } catch(e) { return null; }
 }
+
+/* Numero per WhatsApp (prefisso 39, senza spazi né +). */
+const WA = "393405759574", MAIL = "wes.faccin@gmail.com";
+const waLink = m => `https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
 
 let openLb = () => {};
 
@@ -668,24 +638,21 @@ let openLb = () => {};
   /* ---------- storia ---------- */
   const tl = $("#timeline");
   let STORIA = [];
-  const img = f => `<img src="${esc(f.src)}" alt="${esc(f.alt || "")}" loading="lazy" decoding="async">`;
   function mediaHTML(s, i){
-    const f = s.foto || [], b = (k, cls) => `<button type="button" class="${cls || ""}" data-t="${i}" data-k="${k}" aria-label="Ingrandisci: ${esc(f[k].alt || s.titolo)}">${img(f[k])}</button>`;
-    if (s.video) return `<figure class="media"><div class="film"><video preload="none" playsinline poster="${esc(s.video.poster)}" aria-label="${esc(s.video.alt)}"><source src="${esc(s.video.src)}" type="video/mp4"></video><button class="play" type="button"><svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M0 0l16 9L0 18z"/></svg>Guarda il video</button></div><figcaption>${esc(s.video.alt)}</figcaption></figure>`;
+    const f = s.foto || [];
+    if (s.video) return `<div class="media"><video preload="none" playsinline poster="${esc(s.video.poster)}" aria-label="${esc(s.video.alt)}"><source src="${esc(s.video.src)}" type="video/mp4"></video><button class="play" type="button" aria-label="Guarda il video: ${esc(s.video.alt)}"><span class="et"><svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M0 0l16 9L0 18z"/></svg>Guarda il video</span></button></div>`;
     if (!f.length) return "";
-    if (f.length === 2) return `<figure class="media"><div class="due">${b(0)}${b(1)}</div></figure>`;
-    const n = Math.min(4, f.length - 1), pick = Array.from({length:n}, (_,k) => 1 + Math.floor((k + .5) * (f.length - 1) / n));
-    return `<figure class="media">${b(0, "big")}${n ? `<div class="strip">${pick.map(k => b(k)).join("")}</div>` : ""}<figcaption>${esc(f[0].alt || s.titolo)}</figcaption>${f.length > 1 ? `<button class="lnk" type="button" data-t="${i}" data-k="0">Guarda tutte le ${f.length} foto</button>` : ""}</figure>`;
+    return `<div class="media"><img src="${esc(f[0].src)}" alt="${esc(f[0].alt || s.titolo)}" loading="lazy" decoding="async"><button type="button" data-t="${i}" aria-label="Apri le foto: ${esc(s.titolo)}">${f.length > 1 ? `<span class="et">${f.length} foto</span>` : ""}</button></div>`;
   }
   function renderStoria(){
-    tl.innerHTML = STORIA.map((s,i) => `<li class="tappa"><div><span class="era">${esc(s.era)}</span><h3>${esc(s.titolo)}</h3><p>${esc(s.testo)}</p>${s.indirizzo ? `<a class="where" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.indirizzo)}" target="_blank" rel="noopener">${esc(s.indirizzo)}</a>` : ""}</div>${mediaHTML(s,i)}</li>`).join("");
+    tl.innerHTML = STORIA.map((s,i) => `<li class="tappa">${mediaHTML(s,i)}<span class="era">${esc(s.era)}</span><span class="fascia" aria-hidden="true"></span><h3>${esc(s.titolo)}</h3><p>${esc(s.testo)}</p></li>`).join("");
   }
   tl.addEventListener("click", e => {
     const p = e.target.closest(".play");
     if (p) { const v = p.previousElementSibling; p.hidden = true; v.controls = true; v.play().catch(() => {}); v.focus({preventScroll:true}); return; }
     const b = e.target.closest("[data-t]"); if (!b) return;
     const s = STORIA[+b.dataset.t];
-    openLb(s.foto.map(f => ({src: f.src, big: f.big, alt: f.alt || s.titolo})), +b.dataset.k);
+    openLb(s.foto.map(f => ({src: f.src, big: f.big, alt: f.alt || s.titolo})), 0);
   });
   loadJSON("storia.json").then(d => { STORIA = ((d && d.tappe) || STORIA_FALLBACK.tappe).filter(Boolean); renderStoria(); });
 
@@ -694,21 +661,20 @@ let openLb = () => {};
   const cd = $("#cd"); let AUTO = [], filtro = "Tutte", cur = null, ci = 0;
   const km = n => (+n).toLocaleString("it-IT") + " km";
   const titolo = a => `${a.marca} ${a.modello}`;
+  const linkAuto = a => location.origin + location.pathname + "#auto-" + a.id;
   function renderCars(){
     const list = AUTO.filter(a => filtro === "Tutte" || a.alimentazione === filtro);
     carsEl.innerHTML = list.map(a => `<li class="car">
-      <div class="car-pic">${a.foto && a.foto[0] ? `<img src="${esc(a.foto[0])}" alt="${esc(titolo(a))}" loading="lazy" decoding="async">` : ""}${a.esempio ? '<span class="stato">Esempio</span>' : a.stato === "riservata" ? '<span class="stato res">Riservata</span>' : ""}</div>
-      <h3>${esc(titolo(a))}</h3><p>${esc(a.versione || "")}</p>
-      <p class="dati">${[a.anno, a.km != null ? km(a.km) : "", a.alimentazione, a.cambio].filter(Boolean).map(s => esc(String(s).toLowerCase())).join(", ")}</p>
-      <button class="lnk" type="button" data-car="${esc(a.id)}" aria-label="Foto e dettagli: ${esc(titolo(a))}">Foto e dettagli</button></li>`).join("");
+      <div class="car-pic">${a.foto && a.foto[0] ? `<img src="${esc(a.foto[0])}" alt="" loading="lazy" decoding="async">` : ""}${a.esempio ? '<span class="stato">Esempio</span>' : a.stato === "riservata" ? '<span class="stato res">Riservata</span>' : ""}</div>
+      <div class="car-b"><h3><button type="button" data-car="${esc(a.id)}">${esc(titolo(a))}</button></h3><p class="ver">${esc(a.versione || "")}</p>
+      <dl>${[["Anno", a.anno], ["Km", a.km != null ? (+a.km).toLocaleString("it-IT") : ""], ["Motore", a.alimentazione], ["Cambio", a.cambio]].filter(r => r[1]).map(r => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl></div></li>`).join("");
     emptyEl.hidden = AUTO.length > 0;
-    $("#usatoInfo").textContent = AUTO.length ? `${AUTO.length === 1 ? "Un’auto disponibile" : AUTO.length + " auto disponibili"}, da vedere in via Monte Ortigara.` : "Usato di tutte le marche, da vedere in via Monte Ortigara.";
   }
   function renderFilters(){
     const tipi = [...new Set(AUTO.map(a => a.alimentazione).filter(Boolean))];
     filtersEl.innerHTML = tipi.length > 1 ? ["Tutte", ...tipi].map(f => `<button type="button" aria-pressed="${f === filtro}">${esc(f)}</button>`).join("") : "";
   }
-  filtersEl.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; filtro = b.textContent; renderFilters(); renderCars(); });
+  filtersEl.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; filtro = b.textContent; const go = () => { renderFilters(); renderCars(); }; document.startViewTransition && !reduce ? document.startViewTransition(go) : go(); });
   carsEl.addEventListener("click", e => { const card = e.target.closest(".car"); if (!card) return; const id = card.querySelector("[data-car]").dataset.car; openCar(AUTO.find(a => a.id === id)); });
   function showPhoto(i){
     if (!cur || !cur.foto || !cur.foto.length) return;
@@ -718,17 +684,35 @@ let openLb = () => {};
   }
   function openCar(a){
     if (!a) return; cur = a;
-    const subj = encodeURIComponent(`Informazioni su ${titolo(a)}${a.anno ? " " + a.anno : ""}`);
+    const nome = `${titolo(a)}${a.anno ? " del " + a.anno : ""}`;
+    const msg = `Buongiorno, vorrei informazioni sulla ${nome} che ho visto sul sito. ${linkAuto(a)}`;
     const rows = [["Anno", a.anno], ["Chilometri", a.km != null ? km(a.km) : ""], ["Alimentazione", a.alimentazione], ["Cambio", a.cambio], ["Potenza", a.potenza], ["Colore", a.colore], ["Porte", a.porte]].filter(r => r[1]);
     $("#cdInfo").innerHTML = `<h3>${esc(titolo(a))}</h3><p>${esc(a.versione || "")}</p>
       <dl>${rows.map(r => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>
       ${a.descrizione ? `<p class="desc">${esc(a.descrizione)}</p>` : ""}
-      <div class="ctas"><a class="btn btn-fill" href="tel:+393405759574">Chiama</a><a class="btn btn-line" href="mailto:wes.faccin@gmail.com?subject=${subj}">Scrivici</a></div>`;
+      <div class="ctas"><a class="btn btn-wa" href="${waLink(msg)}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chiedi su WhatsApp</a><a class="btn btn-line" href="tel:+393405759574">Chiama</a><button class="btn btn-line" type="button" data-share>Condividi</button></div>`;
     const f = a.foto || [];
     $("#cdThumbs").innerHTML = f.length > 1 ? f.map((src,k) => `<button type="button" aria-label="Foto ${k+1}"><img src="${esc(src)}" alt="" loading="lazy"></button>`).join("") : "";
     $("#cdGal").hidden = !f.length; $("#cdPrev").hidden = $("#cdNext").hidden = f.length < 2;
     showPhoto(0); cd.showModal();
+    history.replaceState(null, "", "#auto-" + a.id);
   }
+  cd.addEventListener("close", () => { if (location.hash.startsWith("#auto-")) history.replaceState(null, "", location.pathname + location.search); });
+  /* il link dell'auto si può mandare a un cliente: apre direttamente la scheda */
+  $("#cdInfo").addEventListener("click", async e => {
+    const b = e.target.closest("[data-share]"); if (!b) return;
+    const d = {title: titolo(cur), url: linkAuto(cur)};
+    try { if (navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(d.url); b.textContent = "Link copiato"; } } catch(err) {}
+  });
+  const daLink = () => { const m = location.hash.match(/^#auto-(.+)$/); if (m && !cd.open) openCar(AUTO.find(a => a.id === decodeURIComponent(m[1]))); };
+  window.addEventListener("hashchange", daLink);
+  /* dati per Google sulle auto vere (non gli esempi) */
+  const perGoogle = () => {
+    const vere = AUTO.filter(a => !a.esempio); if (!vere.length) return;
+    const s = document.createElement("script"); s.type = "application/ld+json";
+    s.textContent = JSON.stringify({"@context":"https://schema.org","@graph":vere.map(a => ({"@type":"Car",name:`${titolo(a)} ${a.versione || ""}`.trim(),brand:a.marca,model:a.modello,vehicleModelDate:String(a.anno || ""),mileageFromOdometer:{"@type":"QuantitativeValue",value:a.km,unitCode:"KMT"},fuelType:a.alimentazione,vehicleTransmission:a.cambio,color:a.colore,itemCondition:"https://schema.org/UsedCondition",image:(a.foto || []).map(f => new URL(f, location.href).href),url:linkAuto(a)}))});
+    document.head.append(s);
+  };
   $("#cdThumbs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) showPhoto([...$("#cdThumbs").children].indexOf(b)); });
   $("#cdPrev").onclick = () => showPhoto(ci-1); $("#cdNext").onclick = () => showPhoto(ci+1);
   $("#cdClose").onclick = () => cd.close();
@@ -741,8 +725,30 @@ let openLb = () => {};
   loadJSON("usato.json").then(d => {
     const data = d || USATO_FALLBACK;
     AUTO = (data.auto || []).filter(a => a && a.stato !== "venduta");
-    renderFilters(); renderCars();
+    renderFilters(); renderCars(); fillUsato(); daLink(); perGoogle();
   });
+
+  /* richiesta: prepara il messaggio, lo invia il cliente dalla sua app. Il sito non salva nulla. */
+  const ask = $("#ask");
+  const tipo = () => ask.elements.tipo.value;
+  const setTipo = v => { ask.elements.tipo.value = v; ask.querySelectorAll("[data-per]").forEach(el => { const on = el.dataset.per === v; el.hidden = !on; el.querySelectorAll("input,select").forEach(i => i.disabled = !on); }); };
+  function fillUsato(){ $("#askUsata").innerHTML = '<option value="">Non ho ancora scelto</option>' + AUTO.filter(a => a.stato !== "riservata").map(a => `<option>${esc(titolo(a))}${a.anno ? " del " + esc(a.anno) : ""}</option>`).join(""); }
+  function messaggio(){
+    const v = n => String(ask.elements[n]?.value || "").trim(), chi = v("nome") ? `, sono ${v("nome")}` : "";
+    const t = {
+      nuova: () => v("modello") ? `vorrei un preventivo per la Suzuki ${v("modello")}` : "vorrei un preventivo per una Suzuki nuova",
+      usata: () => v("usata") ? `mi interessa la ${v("usata")} che ho visto sul sito` : "cerco un’auto usata",
+      permuta: () => `vorrei far valutare la mia ${v("auto") || "auto"}${v("anno") ? " del " + v("anno") : ""}${v("km") ? ", " + v("km") + " km" : ""}`,
+      cerco: () => `sto cercando ${v("cerco") || "un’auto"}`
+    }[tipo()]();
+    return `Buongiorno${chi}. ${t[0].toUpperCase() + t.slice(1)}.${v("note") ? "\n" + v("note") : ""}`;
+  }
+  ask.addEventListener("change", e => { if (e.target.name === "tipo") setTipo(e.target.value); });
+  const prepara = () => { $("#askWa").href = waLink(messaggio()); $("#askMail").href = `mailto:${MAIL}?subject=${encodeURIComponent("Richiesta dal sito")}&body=${encodeURIComponent(messaggio())}`; };
+  ask.addEventListener("input", prepara); ask.addEventListener("change", prepara);
+  ask.addEventListener("submit", e => { e.preventDefault(); prepara(); $("#askWa").click(); });
+  setTipo("nuova"); prepara();
+  document.addEventListener("click", e => { const a = e.target.closest("[data-ask]"); if (!a) return; setTipo("nuova"); ask.elements.modello.value = a.dataset.ask; prepara(); });
 
   /* aperto ora */
   (function(){
@@ -753,8 +759,8 @@ let openLb = () => {};
       const day = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday], m = +p.hour*60 + +p.minute;
       const now = (H[day]||[]).find(([a,b]) => m >= a && m < b);
       const f = x => `${Math.floor(x/60)}:${String(x%60).padStart(2,"0")}`.replace(":00","").replace(":",".");
-      if (now) say(`Adesso è aperto, fino alle ${f(now[1])}`);
-      else say("Adesso è chiuso");
+      if (now) say(`Aperto adesso, fino alle ${f(now[1])}`);
+      else say("Adesso chiuso");
     } catch(e) {}
   })();
 

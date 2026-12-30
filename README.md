@@ -51,15 +51,19 @@ Elimina eventuali record A o CNAME già presenti per `@` e `www` (pagina di parc
 ```
 
 - `stato`: `disponibile`, `riservata` (mostra il bollino) o `venduta` (l’auto sparisce dal sito).
+- Ogni auto ha un suo link, `https://…/#auto-` seguito dall’`id`: apre direttamente la scheda e si può mandare a un cliente. Non cambiare l’`id` dopo averlo condiviso.
 - Le auto sono separate da una virgola. **Cancella i 3 esempi** (`"esempio": true`) prima di andare online.
 - Il sito si aggiorna da solo dopo circa un minuto dal commit.
+
+### Richieste dei clienti
+Il modulo “Cosa ti serve?” e i pulsanti WhatsApp usano il numero in `const WA` dentro `index.html` (il numero compare anche nei link `wa.me` della pagina). Il numero deve essere attivo su WhatsApp.
 
 ## 5. Storia (foto d’epoca)
 1. Carica le foto in `img/storia/` (orizzontali, larghe circa 1200 px; vanno bene JPG scansionati).
 2. In `storia.json`, nella tappa giusta, aggiungi a `"foto"` qualcosa come `{"src": "img/storia/san-quirico-1.jpg", "alt": "Il piazzale di San Quirico negli anni ’70"}`.
 3. Una tappa può avere un video al posto delle foto: `"video": {"src": "img/storia/nome.mp4", "poster": "img/storia/nome.webp", "alt": "Descrizione"}`. Il video si carica solo quando qualcuno preme "Guarda il video".
 
-Colori e caratteri del sito sono all’inizio di `index.html`: `--s1`…`--s5` sono le cinque strisce della facciata, `--display` il carattere dei titoli (Jost), `--body` quello dei testi (Libre Franklin).
+Colori all’inizio di `index.html` (`--navy` del logo, `--red`). Il carattere è Libre Franklin, in `fonts/`.
 
 ## 6. Recensioni automatiche (facoltativo)
 Una GitHub Action (`.github/workflows/recensioni.yml`) aggiorna ogni giorno `reviews.json` con valutazione media, numero di recensioni e le recensioni che Google rende disponibili.
