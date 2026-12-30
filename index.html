@@ -119,11 +119,11 @@ section.alt{background:var(--paper)}
 .empty p{margin-top:4px;max-width:60ch;text-wrap:balance}
 
 /* gamma */
-.models{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
-.model{background:var(--paper);border-radius:var(--r);padding:18px 18px 14px;display:flex;flex-direction:column}
-.model img{width:100%;height:auto;margin-bottom:14px}
-.model p{font-size:16px;color:var(--muted);margin-bottom:10px}
-.model .azioni{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px}
+.models{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.model{background:var(--paper);border-radius:var(--r);padding:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center}
+.model img{width:100%;height:auto}
+.model p{font-size:16px;color:var(--muted);margin:2px 0 8px}
+.model .azioni{display:flex;flex-wrap:wrap;gap:0 18px}
 .model .lnk{font-size:16px}
 
 /* chiama o scrivi */
@@ -232,6 +232,7 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
   .timeline,.models{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(260px,38%);overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(var(--g)*-1);padding:0 var(--g);scroll-padding-left:var(--g);scrollbar-width:none}
   .timeline::-webkit-scrollbar,.models::-webkit-scrollbar{display:none}
   .tappa,.model{scroll-snap-align:start}
+  .model{grid-template-columns:minmax(0,1fr);gap:10px;align-content:start}
 }
 @media (max-width:860px){
   .hero{grid-template-columns:minmax(0,1fr)}
@@ -334,11 +335,12 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
     <div class="wrap">
       <div class="head"><h2 id="h-nuovo">Suzuki nuove</h2></div>
       <ul class="models">
-        <li class="model"><img src="img/modello-swift.webp" alt="Suzuki Swift Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Swift Hybrid</h3><p>Compatta ibrida</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Swift%20Hybrid" aria-label="Preventivo per Swift Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/NUOVA_SWIFT_HYBRID_524.pdf" target="_blank" rel="noopener" aria-label="Catalogo Swift Hybrid, PDF">Catalogo</a></div></li>
-        <li class="model"><img src="img/modello-vitara.webp" alt="Suzuki Vitara Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Vitara Hybrid</h3><p>SUV ibrido, anche 4x4</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Vitara%20Hybrid" aria-label="Preventivo per Vitara Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/VITARA-HYBRID_CATALOGO_221.pdf" target="_blank" rel="noopener" aria-label="Catalogo Vitara Hybrid, PDF">Catalogo</a></div></li>
-        <li class="model"><img src="img/modello-scross.webp" alt="Suzuki S-Cross Hybrid grigia" width="600" height="316" loading="lazy" decoding="async"><h3>S-Cross Hybrid</h3><p>SUV ibrido, il più spazioso</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20S-Cross%20Hybrid" aria-label="Preventivo per S-Cross Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/SCROSS-HYBRID_CATALOGO_121.pdf" target="_blank" rel="noopener" aria-label="Catalogo S-Cross Hybrid, PDF">Catalogo</a></div></li>
-        <li class="model"><img src="img/modello-evitara.webp" alt="Suzuki e VITARA verde" width="600" height="316" loading="lazy" decoding="async"><h3>e VITARA</h3><p>SUV elettrico</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20e%20VITARA" aria-label="Preventivo per e VITARA">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/EVITARA_CATALOGO_426.pdf" target="_blank" rel="noopener" aria-label="Catalogo e VITARA, PDF">Catalogo</a></div></li>
-        <li class="model"><img src="img/modello-across.webp" alt="Suzuki Across Plug-in grigio scuro" width="600" height="316" loading="lazy" decoding="async"><h3>Across Plug-in</h3><p>SUV ibrido plug-in</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Across%20Plug-in" aria-label="Preventivo per Across Plug-in">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2026/07/ITA01-CACRO-826.pdf" target="_blank" rel="noopener" aria-label="Catalogo Across Plug-in, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-swift.webp" alt="Suzuki Swift Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><div><h3>Swift Hybrid</h3><p>Compatta ibrida</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Swift%20Hybrid" aria-label="Preventivo per Swift Hybrid">Preventivo</a><a class="lnk" href="cataloghi/swift-hybrid.pdf" target="_blank" rel="noopener" aria-label="Catalogo Swift Hybrid, PDF">Catalogo</a></div></div></li>
+        <li class="model"><img src="img/modello-vitara.webp" alt="Suzuki Vitara Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><div><h3>Vitara Hybrid</h3><p>SUV ibrido, anche 4x4</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Vitara%20Hybrid" aria-label="Preventivo per Vitara Hybrid">Preventivo</a><a class="lnk" href="cataloghi/vitara-hybrid.pdf" target="_blank" rel="noopener" aria-label="Catalogo Vitara Hybrid, PDF">Catalogo</a></div></div></li>
+        <li class="model"><img src="img/modello-scross.webp" alt="Suzuki S-Cross Hybrid grigia" width="600" height="316" loading="lazy" decoding="async"><div><h3>S-Cross Hybrid</h3><p>SUV ibrido, il più spazioso</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20S-Cross%20Hybrid" aria-label="Preventivo per S-Cross Hybrid">Preventivo</a><a class="lnk" href="cataloghi/s-cross-hybrid.pdf" target="_blank" rel="noopener" aria-label="Catalogo S-Cross Hybrid, PDF">Catalogo</a></div></div></li>
+        <li class="model"><img src="img/modello-evitara.webp" alt="Suzuki e VITARA verde" width="600" height="316" loading="lazy" decoding="async"><div><h3>e VITARA</h3><p>SUV elettrico</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20e%20VITARA" aria-label="Preventivo per e VITARA">Preventivo</a><a class="lnk" href="cataloghi/e-vitara.pdf" target="_blank" rel="noopener" aria-label="Catalogo e VITARA, PDF">Catalogo</a></div></div></li>
+        <li class="model"><img src="img/modello-across.webp" alt="Suzuki Across Plug-in grigio scuro" width="600" height="316" loading="lazy" decoding="async"><div><h3>Across Plug-in</h3><p>SUV ibrido plug-in</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Across%20Plug-in" aria-label="Preventivo per Across Plug-in">Preventivo</a><a class="lnk" href="cataloghi/across-plug-in.pdf" target="_blank" rel="noopener" aria-label="Catalogo Across Plug-in, PDF">Catalogo</a></div></div></li>
+        <li class="model"><img src="img/modello-ignis.webp" alt="Nuova Suzuki Ignis blu" width="220" height="116" loading="lazy" decoding="async"><div><h3>Nuova Ignis</h3><p>Elettrica, in arrivo nel 2027</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Informazioni%20nuova%20Suzuki%20Ignis">Chiedi informazioni</a></div></div></li>
       </ul>
     </div>
   </section>

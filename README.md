@@ -56,6 +56,9 @@ Elimina eventuali record A o CNAME già presenti per `@` e `www` (pagina di parc
 - Le auto sono separate da una virgola. Con la lista vuota (`"auto": []`) il sito mostra “In arrivo”.
 - Il sito si aggiorna da solo dopo circa un minuto dal commit.
 
+### Cataloghi Suzuki
+Sono in `cataloghi/`. Quando esce un’edizione nuova sostituisci il PDF tenendo **lo stesso nome** (`swift-hybrid.pdf`, `vitara-hybrid.pdf`, `s-cross-hybrid.pdf`, `e-vitara.pdf`, `across-plug-in.pdf`): i link restano validi. Prima controlla che non ci siano prezzi.
+
 ## 5. Storia (foto d’epoca)
 1. Carica le foto in `img/storia/` (orizzontali, larghe circa 1200 px; vanno bene JPG scansionati).
 2. In `storia.json`, nella tappa giusta, aggiungi a `"foto"` qualcosa come `{"src": "img/storia/san-quirico-1.jpg", "alt": "Il piazzale di San Quirico negli anni ’70"}`.
