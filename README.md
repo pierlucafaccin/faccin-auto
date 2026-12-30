@@ -75,4 +75,4 @@ Una GitHub Action (`.github/workflows/recensioni.yml`) aggiorna ogni giorno `rev
 Limiti: Google restituisce al massimo 5 recensioni, scelte da lui; le altre restano quelle scritte a mano in `index.html` (`RECENSIONI`). Le nuove compaiono in testa al carosello.
 
 ## 7. Privacy
-`privacy.html` è una base da far controllare. Completa **REA** e **PEC** (sono nella visura camerale) togliendo il commento nel file.
+`privacy.html` è una base da far controllare al commercialista. I dati della ditta (P.IVA, REA) vengono dalla visura camerale.

@@ -28,6 +28,4 @@ for nome in ("index.html", "privacy.html", "sitemap.xml"):
 (qui / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: https://{DOMINIO}/sitemap.xml\n", encoding="utf-8")
 (qui / "CNAME").write_text(DOMINIO + "\n", encoding="utf-8")
 
-if "INSERIRE" in (qui / "privacy.html").read_text(encoding="utf-8") or "VI-000000" in (qui / "privacy.html").read_text(encoding="utf-8"):
-    print("Attenzione: in privacy.html mancano ancora REA e PEC.")
 print(f"Fatto: il sito ora punta a https://{DOMINIO}/")
