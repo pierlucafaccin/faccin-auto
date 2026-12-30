@@ -55,9 +55,6 @@ Elimina eventuali record A o CNAME già presenti per `@` e `www` (pagina di parc
 - Le auto sono separate da una virgola. **Cancella i 3 esempi** (`"esempio": true`) prima di andare online.
 - Il sito si aggiorna da solo dopo circa un minuto dal commit.
 
-### Richieste dei clienti
-Il modulo “Cosa ti serve?” e i pulsanti WhatsApp usano il numero in `const WA` dentro `index.html` (il numero compare anche nei link `wa.me` della pagina). Il numero deve essere attivo su WhatsApp.
-
 ## 5. Storia (foto d’epoca)
 1. Carica le foto in `img/storia/` (orizzontali, larghe circa 1200 px; vanno bene JPG scansionati).
 2. In `storia.json`, nella tappa giusta, aggiungi a `"foto"` qualcosa come `{"src": "img/storia/san-quirico-1.jpg", "alt": "Il piazzale di San Quirico negli anni ’70"}`.

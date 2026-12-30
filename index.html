@@ -27,13 +27,13 @@
 @font-face{font-family:"Libre Franklin";font-weight:100 900;font-display:swap;src:url(fonts/libre-franklin.woff2) format("woff2")}
 /* Colori: il blu notte del logo e il rosso Suzuki. */
 :root{
-  --navy:#13233a; --red:#d1001f; --red-d:#a80019; --wa:#0f7a4a;
+  --navy:#13233a; --red:#d1001f; --red-d:#a80019;
   --bg:#fff; --paper:#f1f3f5; --card:#fff; --ink:#13233a; --text:#3a4452; --muted:#626d7b; --line:#d5dae0; --link:#13233a;
   --r:10px;
   color-scheme:light dark; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px);
 }
 @media (prefers-color-scheme:dark){
-  :root{--navy:#0f1b2c;--red:#d8162f;--bg:#121820;--paper:#1a222c;--card:#222c38;--ink:#f1f4f7;--text:#c6ced7;--muted:#97a3b0;--line:#374352;--link:#f1f4f7;--wa:#12885a}
+  :root{--navy:#0f1b2c;--red:#d8162f;--bg:#121820;--paper:#1a222c;--card:#222c38;--ink:#f1f4f7;--text:#c6ced7;--muted:#97a3b0;--line:#374352;--link:#f1f4f7;}
 }
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 68px)}
@@ -70,8 +70,6 @@ nav.main a:hover{text-decoration:underline;text-decoration-color:var(--red);text
 .btn svg{width:20px;height:20px;flex:none}
 .btn-red{background:var(--red);color:#fff}
 .btn-red:hover{background:var(--red-d)}
-.btn-wa{background:var(--wa);color:#fff}
-.btn-wa:hover{filter:brightness(.88)}
 .btn-line{border-color:var(--line)}
 .btn-line:hover{border-color:var(--ink)}
 .ctas{display:flex;flex-wrap:wrap;gap:10px}
@@ -127,25 +125,16 @@ section.alt{background:var(--paper)}
 .model .azioni{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px}
 .model .lnk{font-size:16px}
 
-/* richiesta */
-.chiedi{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px 72px;align-items:start}
-.chiedi>div>p{margin-top:10px;max-width:40ch}
-.chiedi .ctas{margin-top:20px}
-#ask{background:var(--card);border-radius:var(--r);padding:26px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 16px}
-#ask fieldset{grid-column:1/-1;border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-#ask legend{padding:0;margin-bottom:8px;font-weight:600;color:var(--ink)}
-.scelta input{position:absolute;opacity:0}
-.scelta{position:relative;display:grid;place-items:center;text-align:center;min-height:52px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;font-weight:600;font-size:16px;line-height:1.2;color:var(--ink);cursor:pointer}
-.scelta:hover{border-color:var(--ink)}
-.scelta:has(:checked){background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.scelta:has(:focus-visible){outline:3px solid #3d7be0;outline-offset:2px}
-.f{display:grid;gap:6px;font-weight:600;color:var(--ink);grid-column:span 3;font-size:16px}
-.f.w{grid-column:1/-1}.f.t{grid-column:span 2}
-.f small{font-weight:400;color:var(--muted);font-size:inherit}
-.f input,.f select,.f textarea{width:100%;font-weight:400;background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;min-height:48px;font-size:17px}
-.f textarea{field-sizing:content;min-height:84px;max-height:240px;resize:vertical}
-#ask .ctas{grid-column:1/-1;margin:0}
-#ask .nota{grid-column:1/-1;font-size:15px;color:var(--muted)}
+/* chiama o scrivi */
+.chiedi{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:28px 72px;align-items:center}
+.chiedi h2{font-size:clamp(28px,2.9vw,44px)}
+.chiedi>div>p{margin-top:14px;max-width:44ch;font-size:19px}
+.recapiti{display:grid;gap:12px}
+.recapiti .btn{min-height:68px;font-size:clamp(19px,1.7vw,24px);background-color:var(--card)}
+.recapiti .btn-red{background-color:var(--red);font-size:clamp(24px,2.2vw,32px)}
+.recapiti .btn-red:hover{background-color:var(--red-d)}
+.recapiti .btn svg{width:24px;height:24px}
+.chiedi .recapiti p{margin-top:4px;font-size:17px}
 
 /* foto */
 .marquee{overflow:hidden;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
@@ -267,10 +256,6 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
   .timeline,.models{grid-auto-columns:78%;gap:14px}
   .tappa .fascia{margin-right:-14px}
   .about img{height:230px}
-  #ask{padding:18px 16px;gap:16px 12px}
-  #ask fieldset{grid-template-columns:1fr 1fr}
-  #ask .ctas .btn{flex:1 1 100%}
-  .f.t{grid-column:span 3}.f.t:first-of-type{grid-column:1/-1}
   .reviews{grid-auto-columns:88%;gap:12px}
   .dock{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
   .dock a{display:grid;justify-items:center;align-content:center;gap:3px;height:63px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none}
@@ -288,7 +273,7 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
   <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
   <symbol id="tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
-  <symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.5 20.5l1.3-4.4a8.6 8.6 0 1 1 3.2 3.1z"/><path fill="currentColor" d="M9.3 7.6c.3 0 .5 0 .7.5l.7 1.6c.1.3 0 .5-.6 1.200.6 1.300 1.600 2.200 2.900 2.800.700-.9.900-1 1.200-.9l1.600.8c.4.2.4.4.3.9-.2.900-1.200 1.500-2 1.500-1 0-3.100-.8-4.600-2.300C8 12.200 7.500 10.900 7.500 9.800c0-1 .8-2.200 1.800-2.200z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 5.500h18v13H3zM3 6l9 7 9-7"/></symbol>
 </defs></svg>
 
 <header class="top" id="top">
@@ -301,7 +286,7 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
       <ul>
         <li><a href="#usato">Usato</a></li>
         <li><a href="#nuovo">Nuovo</a></li>
-        <li><a href="#chiedi">Preventivi e permute</a></li>
+        <li><a href="#chiedi">Preventivi</a></li>
         <li><a href="#chi-siamo">Chi siamo</a></li>
         <li><a href="#storia">Storia</a></li>
         <li><a href="#recensioni">Recensioni</a></li>
@@ -349,11 +334,11 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
     <div class="wrap">
       <div class="head"><h2 id="h-nuovo">Suzuki nuove</h2></div>
       <ul class="models">
-        <li class="model"><img src="img/modello-swift.webp" alt="Suzuki Swift Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Swift Hybrid</h3><p>Compatta ibrida</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="Swift Hybrid" aria-label="Preventivo per Swift Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/NUOVA_SWIFT_HYBRID_524.pdf" target="_blank" rel="noopener" aria-label="Catalogo Swift Hybrid, PDF">Catalogo</a></div></li>
-        <li class="model"><img src="img/modello-vitara.webp" alt="Suzuki Vitara Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Vitara Hybrid</h3><p>SUV ibrido, anche 4x4</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="Vitara Hybrid" aria-label="Preventivo per Vitara Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/VITARA-HYBRID_CATALOGO_221.pdf" target="_blank" rel="noopener" aria-label="Catalogo Vitara Hybrid, PDF">Catalogo</a></div></li>
-        <li class="model"><img src="img/modello-scross.webp" alt="Suzuki S-Cross Hybrid grigia" width="600" height="316" loading="lazy" decoding="async"><h3>S-Cross Hybrid</h3><p>SUV ibrido, il più spazioso</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="S-Cross Hybrid" aria-label="Preventivo per S-Cross Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/SCROSS-HYBRID_CATALOGO_121.pdf" target="_blank" rel="noopener" aria-label="Catalogo S-Cross Hybrid, PDF">Catalogo</a></div></li>
-        <li class="model"><img src="img/modello-evitara.webp" alt="Suzuki e VITARA verde" width="600" height="316" loading="lazy" decoding="async"><h3>e VITARA</h3><p>SUV elettrico</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="e VITARA" aria-label="Preventivo per e VITARA">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/EVITARA_CATALOGO_426.pdf" target="_blank" rel="noopener" aria-label="Catalogo e VITARA, PDF">Catalogo</a></div></li>
-        <li class="model"><img src="img/modello-across.webp" alt="Suzuki Across Plug-in grigio scuro" width="600" height="316" loading="lazy" decoding="async"><h3>Across Plug-in</h3><p>SUV ibrido plug-in</p><div class="azioni"><a class="lnk" href="#chiedi" data-ask="Across Plug-in" aria-label="Preventivo per Across Plug-in">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2026/07/ITA01-CACRO-826.pdf" target="_blank" rel="noopener" aria-label="Catalogo Across Plug-in, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-swift.webp" alt="Suzuki Swift Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Swift Hybrid</h3><p>Compatta ibrida</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Swift%20Hybrid" aria-label="Preventivo per Swift Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/NUOVA_SWIFT_HYBRID_524.pdf" target="_blank" rel="noopener" aria-label="Catalogo Swift Hybrid, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-vitara.webp" alt="Suzuki Vitara Hybrid blu" width="600" height="316" loading="lazy" decoding="async"><h3>Vitara Hybrid</h3><p>SUV ibrido, anche 4x4</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Vitara%20Hybrid" aria-label="Preventivo per Vitara Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/VITARA-HYBRID_CATALOGO_221.pdf" target="_blank" rel="noopener" aria-label="Catalogo Vitara Hybrid, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-scross.webp" alt="Suzuki S-Cross Hybrid grigia" width="600" height="316" loading="lazy" decoding="async"><h3>S-Cross Hybrid</h3><p>SUV ibrido, il più spazioso</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20S-Cross%20Hybrid" aria-label="Preventivo per S-Cross Hybrid">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/11/SCROSS-HYBRID_CATALOGO_121.pdf" target="_blank" rel="noopener" aria-label="Catalogo S-Cross Hybrid, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-evitara.webp" alt="Suzuki e VITARA verde" width="600" height="316" loading="lazy" decoding="async"><h3>e VITARA</h3><p>SUV elettrico</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20e%20VITARA" aria-label="Preventivo per e VITARA">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2025/12/EVITARA_CATALOGO_426.pdf" target="_blank" rel="noopener" aria-label="Catalogo e VITARA, PDF">Catalogo</a></div></li>
+        <li class="model"><img src="img/modello-across.webp" alt="Suzuki Across Plug-in grigio scuro" width="600" height="316" loading="lazy" decoding="async"><h3>Across Plug-in</h3><p>SUV ibrido plug-in</p><div class="azioni"><a class="lnk" href="mailto:wes.faccin@gmail.com?subject=Preventivo%20Suzuki%20Across%20Plug-in" aria-label="Preventivo per Across Plug-in">Preventivo</a><a class="lnk" href="https://cdnwp.dealerk.com/e100854c/uploads/2026/07/ITA01-CACRO-826.pdf" target="_blank" rel="noopener" aria-label="Catalogo Across Plug-in, PDF">Catalogo</a></div></li>
       </ul>
     </div>
   </section>
@@ -361,32 +346,14 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
   <section class="s alt" id="chiedi" aria-labelledby="h-chiedi">
     <div class="wrap chiedi">
       <div>
-        <h2 id="h-chiedi">Cosa ti serve?</h2>
-        <p>Preventivi, prove su strada, permute, auto da cercare. Compila quello che sai, il messaggio si scrive da solo.</p>
-        <div class="ctas"><a class="btn btn-line" href="tel:+393405759574"><svg><use href="#tel"/></svg>340 575 9574</a></div>
+        <h2 id="h-chiedi">Cerchi un’auto nuova o usata? Vuoi vendere la tua?</h2>
+        <p>Chiama o manda una mail. Ti risponde Massimo, anche per un preventivo o una prova su strada.</p>
       </div>
-      <form id="ask" autocomplete="on">
-        <fieldset>
-          <legend>Mi interessa</legend>
-          <label class="scelta"><input type="radio" name="tipo" value="nuova" checked>Una Suzuki nuova</label>
-          <label class="scelta"><input type="radio" name="tipo" value="usata">Un’auto usata</label>
-          <label class="scelta"><input type="radio" name="tipo" value="permuta">Valutare la mia</label>
-          <label class="scelta"><input type="radio" name="tipo" value="cerco">Farne cercare una</label>
-        </fieldset>
-        <label class="f w" data-per="nuova">Modello<select name="modello"><option value="">Non ho ancora scelto</option><option>Swift Hybrid</option><option>Vitara Hybrid</option><option>S-Cross Hybrid</option><option>e VITARA</option><option>Across Plug-in</option></select></label>
-        <label class="f w" data-per="usata">Auto<select name="usata" id="askUsata"><option value="">Non ho ancora scelto</option></select></label>
-        <label class="f t" data-per="permuta">Marca e modello<input name="auto" placeholder="Fiat Panda"></label>
-        <label class="f t" data-per="permuta">Anno<input name="anno" inputmode="numeric" maxlength="4"></label>
-        <label class="f t" data-per="permuta">Chilometri<input name="km" inputmode="numeric" maxlength="9"></label>
-        <label class="f w" data-per="cerco">Che auto cerchi?<input name="cerco" placeholder="un Jimny verde, anche usato"></label>
-        <label class="f w"><span>Altro da dirci <small>(facoltativo)</small></span><textarea name="note" rows="2"></textarea></label>
-        <label class="f w"><span>Il tuo nome <small>(facoltativo)</small></span><input name="nome" autocomplete="name"></label>
-        <div class="ctas">
-          <a class="btn btn-wa" id="askWa" href="https://wa.me/393405759574" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Scrivi su WhatsApp</a>
-          <a class="btn btn-line" id="askMail" href="mailto:wes.faccin@gmail.com">Scrivi per email</a>
-        </div>
-        <p class="nota">Si apre la tua app con il messaggio pronto: lo rileggi e lo invii tu.</p>
-      </form>
+      <div class="recapiti">
+        <a class="btn btn-red" href="tel:+393405759574"><svg><use href="#tel"/></svg>340 575 9574</a>
+        <a class="btn btn-line" href="mailto:wes.faccin@gmail.com"><svg><use href="#mail"/></svg>wes.faccin@gmail.com</a>
+        <p>Se preferisci, siamo anche su <a href="https://wa.me/393405759574" target="_blank" rel="noopener">WhatsApp</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -471,7 +438,7 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
 
 <nav class="dock" aria-label="Contatti rapidi">
   <a href="tel:+393405759574"><svg><use href="#tel"/></svg>Chiama</a>
-  <a href="https://wa.me/393405759574" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+  <a href="mailto:wes.faccin@gmail.com"><svg><use href="#mail"/></svg>Email</a>
   <a href="https://www.google.com/maps/search/?api=1&query=Faccin+Auto+Via+Monte+Ortigara+72+Cornedo+Vicentino" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Indicazioni</a>
 </nav>
 
@@ -531,10 +498,6 @@ async function loadJSON(url){
   if (location.protocol === "file:") return null;
   try { const r = await fetch(url, {cache: "no-cache"}); if (!r.ok) return null; return await r.json(); } catch(e) { return null; }
 }
-
-/* Numero per WhatsApp (prefisso 39, senza spazi né +). */
-const WA = "393405759574", MAIL = "wes.faccin@gmail.com";
-const waLink = m => `https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
 
 let openLb = () => {};
 
@@ -685,12 +648,11 @@ let openLb = () => {};
   function openCar(a){
     if (!a) return; cur = a;
     const nome = `${titolo(a)}${a.anno ? " del " + a.anno : ""}`;
-    const msg = `Buongiorno, vorrei informazioni sulla ${nome} che ho visto sul sito. ${linkAuto(a)}`;
     const rows = [["Anno", a.anno], ["Chilometri", a.km != null ? km(a.km) : ""], ["Alimentazione", a.alimentazione], ["Cambio", a.cambio], ["Potenza", a.potenza], ["Colore", a.colore], ["Porte", a.porte]].filter(r => r[1]);
     $("#cdInfo").innerHTML = `<h3>${esc(titolo(a))}</h3><p>${esc(a.versione || "")}</p>
       <dl>${rows.map(r => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>
       ${a.descrizione ? `<p class="desc">${esc(a.descrizione)}</p>` : ""}
-      <div class="ctas"><a class="btn btn-wa" href="${waLink(msg)}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chiedi su WhatsApp</a><a class="btn btn-line" href="tel:+393405759574">Chiama</a><button class="btn btn-line" type="button" data-share>Condividi</button></div>`;
+      <div class="ctas"><a class="btn btn-red" href="tel:+393405759574"><svg><use href="#tel"/></svg>Chiama</a><a class="btn btn-line" href="mailto:wes.faccin@gmail.com?subject=${encodeURIComponent("Informazioni su " + nome)}"><svg><use href="#mail"/></svg>Manda una mail</a></div><button class="lnk" type="button" data-share>Condividi questa auto</button><div></div>`;
     const f = a.foto || [];
     $("#cdThumbs").innerHTML = f.length > 1 ? f.map((src,k) => `<button type="button" aria-label="Foto ${k+1}"><img src="${esc(src)}" alt="" loading="lazy"></button>`).join("") : "";
     $("#cdGal").hidden = !f.length; $("#cdPrev").hidden = $("#cdNext").hidden = f.length < 2;
@@ -725,30 +687,8 @@ let openLb = () => {};
   loadJSON("usato.json").then(d => {
     const data = d || USATO_FALLBACK;
     AUTO = (data.auto || []).filter(a => a && a.stato !== "venduta");
-    renderFilters(); renderCars(); fillUsato(); daLink(); perGoogle();
+    renderFilters(); renderCars(); daLink(); perGoogle();
   });
-
-  /* richiesta: prepara il messaggio, lo invia il cliente dalla sua app. Il sito non salva nulla. */
-  const ask = $("#ask");
-  const tipo = () => ask.elements.tipo.value;
-  const setTipo = v => { ask.elements.tipo.value = v; ask.querySelectorAll("[data-per]").forEach(el => { const on = el.dataset.per === v; el.hidden = !on; el.querySelectorAll("input,select").forEach(i => i.disabled = !on); }); };
-  function fillUsato(){ $("#askUsata").innerHTML = '<option value="">Non ho ancora scelto</option>' + AUTO.filter(a => a.stato !== "riservata").map(a => `<option>${esc(titolo(a))}${a.anno ? " del " + esc(a.anno) : ""}</option>`).join(""); }
-  function messaggio(){
-    const v = n => String(ask.elements[n]?.value || "").trim(), chi = v("nome") ? `, sono ${v("nome")}` : "";
-    const t = {
-      nuova: () => v("modello") ? `vorrei un preventivo per la Suzuki ${v("modello")}` : "vorrei un preventivo per una Suzuki nuova",
-      usata: () => v("usata") ? `mi interessa la ${v("usata")} che ho visto sul sito` : "cerco un’auto usata",
-      permuta: () => `vorrei far valutare la mia ${v("auto") || "auto"}${v("anno") ? " del " + v("anno") : ""}${v("km") ? ", " + v("km") + " km" : ""}`,
-      cerco: () => `sto cercando ${v("cerco") || "un’auto"}`
-    }[tipo()]();
-    return `Buongiorno${chi}. ${t[0].toUpperCase() + t.slice(1)}.${v("note") ? "\n" + v("note") : ""}`;
-  }
-  ask.addEventListener("change", e => { if (e.target.name === "tipo") setTipo(e.target.value); });
-  const prepara = () => { $("#askWa").href = waLink(messaggio()); $("#askMail").href = `mailto:${MAIL}?subject=${encodeURIComponent("Richiesta dal sito")}&body=${encodeURIComponent(messaggio())}`; };
-  ask.addEventListener("input", prepara); ask.addEventListener("change", prepara);
-  ask.addEventListener("submit", e => { e.preventDefault(); prepara(); $("#askWa").click(); });
-  setTipo("nuova"); prepara();
-  document.addEventListener("click", e => { const a = e.target.closest("[data-ask]"); if (!a) return; setTipo("nuova"); ask.elements.modello.value = a.dataset.ask; prepara(); });
 
   /* aperto ora */
   (function(){
