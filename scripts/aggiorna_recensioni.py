@@ -11,7 +11,8 @@ KEY = os.environ.get("GOOGLE_PLACES_API_KEY")
 PLACE_ID = os.environ.get("GOOGLE_PLACE_ID")
 FILE = os.path.join(os.path.dirname(__file__), "..", "reviews.json")
 if not KEY:
-    sys.exit("Manca GOOGLE_PLACES_API_KEY")
+    print("GOOGLE_PLACES_API_KEY non impostata: niente da aggiornare")
+    sys.exit(0)
 
 def call(url, fields, body=None):
     req = urllib.request.Request(url, data=json.dumps(body).encode() if body else None,

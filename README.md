@@ -5,6 +5,7 @@ Sito statico (HTML, nessun server) pensato per GitHub Pages con dominio `www.fac
 ## 1. Dominio su Aruba
 1. Acquista **solo il dominio** `faccinauto.it`: non serve un piano di hosting Aruba.
 2. Intestalo alla ditta (Faccin Auto di Massimo Faccin, con P.IVA), così il dominio è dell’attività.
+   Poi su GitHub (icona del profilo → Settings → Pages → Add a domain) verifica `faccinauto.it` con il record TXT che ti viene indicato: così nessun altro può usare il dominio su GitHub Pages.
 3. Nel pannello Aruba apri **Gestione DNS** del dominio e imposta:
 
 | Tipo | Nome | Valore |
@@ -18,7 +19,7 @@ Sito statico (HTML, nessun server) pensato per GitHub Pages con dominio `www.fac
 Elimina eventuali record A o CNAME già presenti per `@` e `www` (pagina di parcheggio Aruba).
 
 ## 2. GitHub Pages
-1. Carica il contenuto di questa cartella nel repository (il file `CNAME` contiene già `www.faccinauto.it`).
+1. Quando i DNS sono attivi lancia `python scripts/vai_in_produzione.py` e fai commit e push: cambia gli indirizzi, toglie il blocco a Google e crea il file `CNAME`. Non farlo prima, o il sito di prova smette di funzionare.
 2. Settings → Pages → Custom domain: `www.faccinauto.it` → attendi la verifica DNS → spunta **Enforce HTTPS**.
 3. `faccinauto.it` senza www viene reindirizzato automaticamente.
 
@@ -52,7 +53,7 @@ Elimina eventuali record A o CNAME già presenti per `@` e `www` (pagina di parc
 
 - `stato`: `disponibile`, `riservata` (mostra il bollino) o `venduta` (l’auto sparisce dal sito).
 - Ogni auto ha un suo link, `https://…/#auto-` seguito dall’`id`: apre direttamente la scheda e si può mandare a un cliente. Non cambiare l’`id` dopo averlo condiviso.
-- Le auto sono separate da una virgola. **Cancella i 3 esempi** (`"esempio": true`) prima di andare online.
+- Le auto sono separate da una virgola. Con la lista vuota (`"auto": []`) il sito mostra “In arrivo”.
 - Il sito si aggiorna da solo dopo circa un minuto dal commit.
 
 ## 5. Storia (foto d’epoca)

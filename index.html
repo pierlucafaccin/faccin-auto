@@ -114,8 +114,9 @@ section.alt{background:var(--paper)}
 .car dl{grid-template-columns:repeat(4,auto);justify-content:space-between;gap:0 12px;border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
 .car dt{font-size:14px;color:var(--muted);grid-row:1}
 .car dd{margin:0;font-weight:600;color:var(--ink);font-size:16px;white-space:nowrap}
-.empty{background:var(--card);border-radius:var(--r);padding:28px}
-.empty p{margin:6px 0 18px}
+.empty{background:var(--card);border-radius:var(--r);padding:26px 30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px}
+.empty h3{font-size:26px}
+.empty p{margin-top:4px;max-width:60ch;text-wrap:balance}
 
 /* gamma */
 .models{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
@@ -301,8 +302,8 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
       <h1>Suzuki nuove e usato di tutte le marche</h1>
       <p>Faccin Auto è il Suzuki Point di Cornedo Vicentino.</p>
       <div class="ctas">
-        <a class="btn btn-red" href="#usato">Vedi l’usato</a>
-        <a class="btn btn-line" href="#nuovo">Vedi il nuovo</a>
+        <a class="btn btn-red" href="#nuovo">Vedi il nuovo</a>
+        <a class="btn btn-line" href="#usato">Vedi l’usato</a>
       </div>
       <p class="stato-ora"><b class="open-now"></b> <a href="#contatti">Orari e indirizzo</a></p>
     </div>
@@ -320,9 +321,11 @@ dialog.cd{background:var(--bg);border-radius:14px;width:min(1060px,94vw);max-hei
       </div>
       <ul class="cars" id="cars" aria-live="polite"></ul>
       <div class="empty" id="usatoEmpty" hidden>
-        <h3>Stiamo aggiornando l’elenco</h3>
-        <p>Chiamaci e ti diciamo cosa c’è in salone oggi.</p>
-        <a class="btn btn-red" href="tel:+393405759574">Chiama 340 575 9574</a>
+        <div>
+          <h3>In arrivo</h3>
+          <p>Presto qui trovi le auto usate con foto e dettagli. Intanto chiama e ti diciamo cosa c’è in salone.</p>
+        </div>
+        <a class="btn btn-line" href="tel:+393405759574"><svg><use href="#tel"/></svg>340 575 9574</a>
       </div>
     </div>
   </section>
