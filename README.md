@@ -57,7 +57,7 @@ Elimina eventuali record A o CNAME già presenti per `@` e `www` (pagina di parc
 - Il sito si aggiorna da solo dopo circa un minuto dal commit.
 
 ### Materiale Suzuki
-Il sito non usa logo, cataloghi né immagini ufficiali Suzuki, solo i nomi dei modelli e foto nostre. Prima di aggiungerli serve l’ok scritto di Suzuki.
+Il sito non usa il logo né i cataloghi Suzuki: prima di aggiungerli serve l’ok scritto. Le immagini dei modelli (`img/modello-*.webp`) sono di Suzuki: se chiede di toglierle, vanno sostituite con foto nostre.
 
 ## 5. Storia (foto d’epoca)
 1. Carica le foto in `img/storia/` (orizzontali, larghe circa 1200 px; vanno bene JPG scansionati).
